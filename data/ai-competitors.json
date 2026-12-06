@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:03:53.822Z",
+  "updated_at": "2026-12-06T06:57:17.503Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -25,29 +25,29 @@
     "OpenAI": {
       "新モデル": 21,
       "資金調達": 15,
-      "提携": 6,
-      "規制": 8,
-      "その他": 100
+      "提携": 7,
+      "規制": 9,
+      "その他": 104
     },
     "Google": {
       "新モデル": 8,
       "資金調達": 1,
       "提携": 0,
       "規制": 0,
-      "その他": 16
+      "その他": 14
     },
     "Anthropic": {
       "新モデル": 26,
-      "資金調達": 38,
+      "資金調達": 37,
       "提携": 4,
       "規制": 7,
-      "その他": 116
+      "その他": 111
     },
     "Meta": {
       "新モデル": 1,
       "資金調達": 0,
       "提携": 1,
-      "規制": 2,
+      "規制": 3,
       "その他": 4
     },
     "xAI": {
@@ -62,7 +62,7 @@
       "資金調達": 0,
       "提携": 0,
       "規制": 0,
-      "その他": 3
+      "その他": 2
     },
     "Mistral": {
       "新モデル": 1,
@@ -104,10 +104,179 @@
       "資金調達": 12,
       "提携": 2,
       "規制": 13,
-      "その他": 92
+      "その他": 93
     }
   },
   "items": [
+    {
+      "id": "6d27804da19e4c41",
+      "title": "OpenAI and Anthropic Say Their AI Found Weaknesses in Internet Encryption",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "www.trendingtopics.eu",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VaDhBN2ZaanZ6eFR2OHgyTURqNjFlRTNXVTVUT05sbW9IdnA2RTJvTng3TkNaMTB6aU1aR3FpQjdYRU9kbFlpVnBKWU51T0ZVN2txVHpqRGFOWWJHeHhkQ0R1THRxNV9XSkl0OWhlTDlzR0l3bVEyRHhXcDA?oc=5",
+      "published_at": "2026-12-06T06:34:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "aa05c4a4be1932a1",
+      "title": "AI: Feeding the Geese Again, Anthropic Joins the Nasdaq-100 Early too. AI-RTZ #1292",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "AI: Reset to Zero",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsMXhlOEdicjUzbkJiTDVUc3JqdnJNTHM2aThWNnREUE9vM210SFFxZWgyYzNLS2t6dDhpdDJXZ1N2LTlqS3Jrc3M1UFZoanlpR1NMMDNnaEhRYzhCYk5ha2xuR2ZIQWd0WnN6bDczWkx0OV96ZG9OM3dBbGw0UQ?oc=5",
+      "published_at": "2026-12-06T06:02:27.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "01dcf7783eab01bf",
+      "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+      "company": "Meta",
+      "type": "規制",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Guardian World",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+      "published_at": "2026-12-06T06:00:48.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "4636238ecee2a944",
+      "title": "OpenAI, Anthropic Pull Encryption Fix Up to H1 2027",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1QzaVZldGdaRG9lc1lsUkRRWkZuaTdraF9SQXN3eHlvN2o0SzlVaUZEbDY2M0syczJtVzV3VGI3SThPUDd6WW9UVnp3QlEzaExYVnlRRjQtemJ2bUFvNFlQa2h6YVdSRGttZHR6M2h2aG5DYl9vS2VXRzJJNHF2T05OX3N2MEZndThXRGctRi1RR3poRUIyRWNOeS1RMVpx?oc=5",
+      "published_at": "2026-12-06T03:39:01.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "b3f69c3d7f0ad2e8",
+      "title": "Oracle: The OpenAI Panic Is A Huge Opportunity",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Seeking Alpha",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkdHbUg0Q01nQW9Bc1AzdmcwTTRQbU1OdVNXV2dmTXZuSW9oUkpBYUUtUU85a0YwUkJPUVVvdDZuWHBvc0NDMy1yNHIyUi1QY1V0WER3QkhlQm1HMzlQTE43VlZxeVpROFRPd19haWhmWFBVc2lHVGxhd3lQNnN5MFJiandBQ2szSGFqTUo4VQ?oc=5",
+      "published_at": "2026-12-06T03:15:33.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "b7df1b36db272b3c",
+      "title": "Anthropic, OpenAI AI Models Find Crypto Flaws",
+      "company": "OpenAI",
+      "type": "規制",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "CASRAI",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
+      "published_at": "2026-12-06T03:07:04.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "daad126b129e201b",
+      "title": "AI Encryption Weaknesses: Anthropic, OpenAI Migrate by 2027",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
+      "published_at": "2026-12-06T02:18:57.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "7fa06181d7d1df09",
+      "title": "OpenAI and Anthropic Fast-Track Quantum-Resistant Encryption by 2027 - Anthropic (NASDAQ:ANT)",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Benzinga",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWR3T1ZiNmxuRHBudTRHeGNGelZoN3FkWHNmV0lCaUh5QWdtYkt5OEpUQ0F6S2ZFV3VHd2x4d3JkMEgzX2lXbGtkMlNkaW5sUk1fV0NJVlV5U3R0TmlBazhxMURxeGRXUUxORGlrY2V0cXhLZm5ET2kzMDdpd1poUWtoaDBMMXB5aUIxM05TUFUwN0xHSTNBbmtrcUVRb185Xy1lalZPaF8?oc=5",
+      "published_at": "2026-12-06T01:57:10.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "3ff334a9933383ca",
+      "title": "OpenAI Growth Slowdown Helps Anthropic, Kantrowitz Says",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSldqTlJESzBaQVpBc1BSUWxKb3JrMFpOcWVvYkpoYWlaclNNWWx4SnQ1bGs2YUZYbFpaRlJ1S1l6SnZwdnNDQUJtSEtjUndUNTcyUF9UZTZDWmxDX2RqbXlYUDBWWWFuQkthcld2X1VFcWVONGpJeGtaUVpISGlVRHpyNkpjMjdGUnFaZWdHS0JjSFZQWlNEOQ?oc=5",
+      "published_at": "2026-12-06T01:52:25.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "a2c66767ec5b92a7",
+      "title": "OpenAI and Anthropic confirm their unreleased AI models found weaknesses in the cryptography that protects the internet",
+      "company": "OpenAI",
+      "type": "提携",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORnI3MGNBM2ZhS0hUQXUxVUU3Vi0xRnpydnpuVi1rREowLWRUTmFVZFEzNzlJd2NCUlBiLTc0Z1J5aHJIdXBzWjI1dVl4TjdTRllrZGJrTy1uc1h5LUtJWllSVXhuVVZGUkFOLTNsNXJlYXBCYjdzOHljd3F0TjZNcTJSZ0tVSldSUUFpSlc4NmZDYW1sZFRDX0RETjktekJDbW5Ma1BDQzlia0ZfZDRhZ25nWlplX29FMUZ6cUZqQ0V4S0dfUjMzSWszSmxBRUpBN0ZzMDcwMlhVYUFwLVl1N042UmNIM1Yx?oc=5",
+      "published_at": "2026-12-06T01:27:31.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "eb77784c8ad0c116",
+      "title": "World in Brief: OpenAI and Anthropic restrict encryption research; US Army completes execution by firing squad",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmh2NUV1aWdtRC1Jdk91bU53Wl9zSU00RkVxdE5hVUo4N0MwWXl2bkhkMVdSXzZCeUpUdVVVQ0l5SnlhR2EzTTlJaGNzTkVIaTJ3bzZxOVd6YXgtcGFHWXoxZEh5ZFdvM1VxMFNvUjdBUzd3b3RLdGQwN1BTZ1VxcEQ4M3Jpa2N6ZFNjbW1OMzBYb3BhNmsw?oc=5",
+      "published_at": "2026-12-06T01:10:19.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c4d6662d8ff73c0e",
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "published_at": "2026-12-05T23:52:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "604611c96b595790",
+      "title": "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out'",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5",
+      "published_at": "2026-12-05T23:16:00.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "f82277c583e085d7",
       "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
@@ -135,6 +304,19 @@
       "analysis": "rule"
     },
     {
+      "id": "7a9b91b72a629e71",
+      "title": "アンソロピック･OpenAI､暗号技術の弱点を発見 脅威の緊急性は否定",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Cd0FBVEI1R2hHZERwMEoyNUcydVhKRkE3U1ZyWWstREt1aVdlQXNZR21QTS12XzZiS3NzUDBMdzdqSnlCaUYzRW9NV1dfdHo0LXlfVnFKSjJmUU8zV2Fnc3NsYzA2Y0xFVWh3cQ?oc=5",
+      "published_at": "2026-12-05T22:40:23.000Z",
+      "analysis": "rule"
+    },
+    {
       "id": "571935371825fe56",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
       "company": "OpenAI",
@@ -158,6 +340,19 @@
       "source": "CircleID",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEg0Y0dDNTEyQXlrM29fZHIxanVySU9ndEs1bGFyTUdYb2JDQjdLaWNuT1RlV0FmQWNGeFNDel9oek9JaEM5UUg2bWhCS09xZUV1MTNsSUNvNkttMDNVb2EzaUZHQWQyUWdpNHpTX2RtaFFKZVlhOU4xVGY3WG9BWWJ0cW1lRG9STW9IU09NYloydGV0dzBtcUNvZjQzTjMzaWtKa01HOVNkX0RuM0E?oc=5",
       "published_at": "2026-12-05T22:23:18.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "ef148de9a2850eb6",
+      "title": "OpenAI revelation rattles Wall Street",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2JKa3RmLTZZS2JiZ3JSV3RYSDdnbjBrRDQ4WFo1WTBNS2RveTNhNWdqNzFxQ3ZYMXhjUWRRanJPZG9ReXI0TzMyMlZlbWFmRkl5YjlNeFZ1UGwtZ25ORkJkcXlkMl9uWTBfTHdNUWlZMzA0WHNybW1MblJDN1lYZWtqU3Vjb2xla0ppV0NkQ19oRUJyU0Mxc1V2TEpmci01TlA4?oc=5",
+      "published_at": "2026-12-05T22:03:00.000Z",
       "analysis": "rule"
     },
     {
@@ -287,6 +482,19 @@
       "crisis_score": 2,
       "source": "日本経済新聞",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fc1M5SzduTW8wTVp5X1B1UHBvdnRWNHA3V2k2NGd4WjdwblRGdjAwUEJIdHd0OTNJbEFuSFpMQlZIdnNQOVUzV3ZoVG1DeDNWMFJ6RlRmalhWUEp0Wi1UUWpqWjZVWGQ5ZXhIcQ?oc=5",
+      "published_at": "2026-12-05T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "fd47d8c43c167a7c",
+      "title": "韓国LG、中国の猛追受け「家電頼み」を転換 フィジカルAIに活路",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdVVfWjNHOW5Id01qeXVBalVkOFM5LUdPYUVEalNVaHZoeEtkQ1lYbHUtWXBGQ2tnOE9QQ0xxVG1HYVhIdFcyaVgtNVlQY2VSRjBxNGpIaFI3V0pEM0FjRHh6VjBwQmZzcUVtTg?oc=5",
       "published_at": "2026-12-05T20:00:00.000Z",
       "analysis": "rule"
     },
@@ -7074,227 +7282,6 @@
       "source": "The Korea Daily",
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyOHVPU1RyNDJmYl9zMks5aDlBSHNETnJPVVFTWUhvNmNKTllsNlV6V0lFUzQ0YWlFeWRFQ3FUX2hkdDBKTXlIZkxKLXo0dzhqbFAxV2tjUWtWN0ZWSlh4cC1JY0xhWUZnbmVN?oc=5",
       "published_at": "2026-11-29T07:12:15.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "761cbfd1bcf3fd63",
-      "title": "OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL)",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Benzinga",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEtTQkowQkpvVkpyUElkaGpyOWVXMjlUcE9qcDBqQTNxemJFX0dHVERIa3M4aGt4bW5hdG5YMDh2SlVBSmlXR0E5OTlKdlI5RVpFVU1taUJ3cEx4NFBYNVc3S1VqczRlOTFjMld0SHA5QnhWZUpLVGJwX2pZVFhBak5ZT3kwY2NXT3hqY01VUEFxaUphck1SVFhPRzlwSWowcVpLOA?oc=5",
-      "published_at": "2026-11-29T06:30:12.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "b2071716669f2959",
-      "title": "Mathematicians seek understanding after OpenAI’s flood of claimed proofs",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Superpower Daily",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmNjaXZ0NU5ab3hURlJfQ0tCd3FCQlFhWFBWRUI3UXI1QlRJSUFfWW90MnhsUmMzTWREa1lKcWNpZXdicjhPdkpVX19SbEoxQjhvVDFtRUlUY3ROd2kzRFh1dGlSZnVSYmVDeW1LWGNlVFdBWEt5endxa1VVSnRXeWFCNU5SMW05N0JXZnFrQks1dTNNY3ZRdFByejdsbzNEckpDMF9FcGRRQQ?oc=5",
-      "published_at": "2026-11-29T06:23:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d48d665e573cee9f",
-      "title": "OpenAI sues Apple over alleged use of former employees for trade secrets",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Crypto Briefing",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEVmUmJlSkN5dTdLYkR2NkxUODg3bnB6aUhOT0NWVGE1Y2E0akphdUxFaC1JZFc3X0NiUDlETE1BZWw5MUtBOEVxeWNnOFhiZUJvSGFFa0xTU1lfSm1WRXd4eEZvemZFRmtNS0FQTmh4SzFxdXpGVWV4MUdicVRac0hDR2YzdWZFak0yczd1WDBvOHlxZmktNEVKcVN6VlJwaGc?oc=5",
-      "published_at": "2026-11-29T06:21:37.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c8cf7f5eca2c9107",
-      "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Mac Observer",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
-      "published_at": "2026-11-29T06:00:46.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "03bdd53d439f315a",
-      "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft and Suppliers",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Mac Observer",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0J5WERXem1ibWNMVGZkU2NtcUZwR0l4Z3ZkamVqU3I4aEJDaWFUN2VzVkZPTVpkenl6NmZoVThTajJBaXRqSDRMTzhQWXhIQUNYMU11bXMyS2tpdm4zRGd6dER3ZTBzelZNTlJPT253c1hoVUhmbzBfbGZrLVpWRnZFaFpycUF2Znl6MWZrYksyY2pZVmVhLXhsY3Z3MTJFN3FwQUJsbw?oc=5",
-      "published_at": "2026-11-29T06:00:46.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "b997ceaa19db2431",
-      "title": "OpenAI is countersuing Apple",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "KXLY.com",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VCQ0xSTGJLY19KTDJORTcyaDNTM0k0NF8wTHg4SUxWcWF6Z09wa1l4WkJqeUw1TnRTamx6NlJPNkhTa2F0LVluTl8tWDhoT3FXaUNldWdrR0d5MDFmWjdVNFpGOVJ1RlpVelhPZzM1cE5rMlc5aDNMYTUyOXp6NEdUQ2pyMHJ4SFBMblZraDh2anI0OF82Y08tMTg1NUdnelNCTXp3?oc=5",
-      "published_at": "2026-11-29T05:17:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "5312055389186427",
-      "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Indian Express",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJudDR5emdZclpqN2oyY0JmVlhQUTJhR0dDVVpnSnZfZmNBaGE3OEJGcVJ5VzZ1OThVUXdwRXJzeGs4YlA4Ykx4UTJCay1tZ1FUaTZPZUtxUGxVOG5PT2V4THVNMThIN0FMcnhtVzB4ek8zdVhONjRuVWNJcTc4MEdJbXRYOGFwLVBnbEZ5LXlaUklTQzN6VURWMzhrQzMwRkEtc19fUVBoQU0tWDFYMG5Md1V0WjNkSS04N3hLZ9IBxgFBVV95cUxPX1VmRXVqUU04SHJMNVUtWGw5Nzd1MHhFbHNYa3VPWGFjdUtzb0pnQWVEMks2clhIOUNZWTlVWHE4Rm11dlR1VVp3WDhBYWN1eWEtbjI0eHhPaTRqbGU2RGoxZExsV21rRDczdEQ4V3JncFpqS0o3QlNVb2JGYkFRWjh0UEVUMVB5R2JVckt3ejNTVm8ydEJOYWVFQ2NQRWdBOEM3UDl3S3VyYW45RnFfdG52bE9tUmNYNWpXUlVVbWg4ZHd3Tnc?oc=5",
-      "published_at": "2026-11-29T05:10:24.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "8c352de6c39b3984",
-      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "company": "Google",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Financial Times",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
-      "published_at": "2026-11-29T05:00:11.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "b45c2ed3dafc7387",
-      "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution'",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Nacionale",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5",
-      "published_at": "2026-11-29T04:26:49.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "9fcfdb9e6eca10a2",
-      "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Nacionale",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
-      "published_at": "2026-11-29T03:59:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "a892d868bd15bcf6",
-      "title": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Latin Times",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWFJZldVS3pwY0Z3ZS05NDF4WFNjVk12b3pJU29DdDljQkxSM3NWalNxdUYwRVZMTE51V1V1UmZyRkw0cVBDdlhseUpQVTNKS3RHM3htNTZGOUVLWUlMaWNZNkp2U3hRY2VfdTBtelhCeGZLVHlqX25JZGszc3lvdnI3YTk?oc=5",
-      "published_at": "2026-11-29T03:21:29.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "2907975778b86e63",
-      "title": "Anthropic Tokenized Stock (Ondo) price today, ANTon to USD live price, marketcap and chart",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "CoinMarketCap",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DWTZaZVpVeU83emp2R1FCemc2cWRfM2V2VkVLR210R2tLbmpHeGM2M3ZoRFhwS0pxRWE3U19HQ0YzaG9VOHRuOWhqMkdMcENhUFd0UnhIdGJwVmJ6QklXaFRNaW1WcmdQTG0xV1g4ejIwbHpSQzFN?oc=5",
-      "published_at": "2026-11-29T03:09:31.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c23f45bf988f05e8",
-      "title": "AIモデルの「コモディティー」化 新たな価値創造の舞台はアプリ層へ",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "日本経済新聞",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85VDhEQk1CTTM5VjJpLXhQYXBPU2lIMUh0emxpSUx3Q256eVgwZHZWcmk5SUh2VHNQX1dUd3V6ZHNsM1VPVVRSLUlSY0xtd0J5bGFRWVlmS00ybTE5ekc5dVpKb2J1U0pIV0gzLQ?oc=5",
-      "published_at": "2026-11-29T02:30:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "01f6b45038383e74",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "company": "Google",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
-      "published_at": "2026-11-29T02:28:05.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "7ac38ab265cff4d1",
-      "title": "China’s disruptive DeepSeek is the latest AI to show signs of resistance and manipulation",
-      "company": "DeepSeek",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Digital Trends",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkxkdG9nRkVJeFZncDg5NUNmNXJGVTg0TmIzVXV6REVYc3lySWpPUmdTMkthZ3VBVUlGX1ZacFlfOWhHUzZ5XzM5WnBKV0dZbTg4ZEpWX0czNFVXelVtYVVLcWJ2dENfZnpmVzh3dTUzbU9sUTNxZExOMVZ6bDA0X2YxM2VYcU9yNlV6eFdR?oc=5",
-      "published_at": "2026-11-29T01:46:45.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ce831b6ac96f6deb",
-      "title": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion",
-      "company": "Anthropic",
-      "type": "資金調達",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Forbes",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5",
-      "published_at": "2026-11-28T23:44:20.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "5949847a52aeb52b",
-      "title": "Anthropic Denies Claude Sabotages AI Research, Citing Overcaution and Training Limits: 13 outlets compared",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "NewsCord",
-      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLXV2eHg1eVdmYWtLSXc0WmVJendrdXcxVEFaTTB4S2RjTzVaUlNfdmJqLTU0MzVydnBsQkRiX1dQc2xpNFBpM0Y0UHhTMVdtdkxSWVo1TExrMENMQ0dLcmF3YVVETU44U2JSWjJQWHVEVkpZTGg4SDFOSG5nNVVTLXV6cXJMTlVGV2ZlYVJsUDhWWXA5c3hjdmRGMEpLbXZyMzB2cnRNSFdiTHVSTzctX1hDYVk5LXB5YkdWSUs4czBTWWpoR0dRaTA2cjhXUVlmbERFTkhUZldzZ1JuVWtTSy1Ha3hNQXpfa2c?oc=5",
-      "published_at": "2026-11-28T23:22:26.000Z",
       "analysis": "rule"
     }
   ]
