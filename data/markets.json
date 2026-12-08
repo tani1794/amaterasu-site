@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:38:22.904Z",
+  "updated_at": "2026-12-08T07:29:29.450Z",
   "fixtures": false,
   "alerts": [],
   "instruments": [
@@ -9,19 +9,15 @@
       "unit": "円",
       "decimals": 0,
       "kind": "index",
-      "value": 59623.4,
-      "as_of": "2026-12-07",
-      "change": -321.37,
-      "change_pct": -0.54,
+      "value": 60012.3,
+      "as_of": "2026-12-08",
+      "change": 388.97,
+      "change_pct": 0.65,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-07T21:38:22.904Z",
+      "updated_at": "2026-12-08T07:29:29.450Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-05-28",
-          "c": 64693.12109375
-        },
         {
           "d": "2026-05-29",
           "c": 66329.5
@@ -537,6 +533,10 @@
         {
           "d": "2026-12-07",
           "c": 59623.359375
+        },
+        {
+          "d": "2026-12-08",
+          "c": 60012.328125
         }
       ]
     },
@@ -562,19 +562,15 @@
       "unit": "円",
       "decimals": 2,
       "kind": "fx",
-      "value": 160.378,
-      "as_of": "2026-12-07",
-      "change": -0.336,
-      "change_pct": -0.21,
+      "value": 160.369,
+      "as_of": "2026-12-08",
+      "change": -0.371,
+      "change_pct": -0.23,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-07T21:38:22.904Z",
+      "updated_at": "2026-12-08T07:29:29.450Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-10",
-          "c": 162.36300659179688
-        },
         {
           "d": "2026-07-12",
           "c": 161.8780059814453
@@ -1089,7 +1085,11 @@
         },
         {
           "d": "2026-12-07",
-          "c": 160.3780059814453
+          "c": 160.74000549316406
+        },
+        {
+          "d": "2026-12-08",
+          "c": 160.36900329589844
         }
       ]
     },
@@ -1106,7 +1106,7 @@
       "change_bp": -7,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-07T21:38:22.904Z",
+      "updated_at": "2026-12-08T07:29:29.450Z",
       "stale": false,
       "history": [
         {
@@ -1637,14 +1637,14 @@
       "unit": "%",
       "decimals": 3,
       "kind": "yield",
-      "value": 2.783,
-      "as_of": "2026-12-04",
-      "change": -0.027,
-      "change_pct": -0.96,
-      "change_bp": -2.7,
+      "value": 2.771,
+      "as_of": "2026-12-07",
+      "change": -0.012,
+      "change_pct": -0.43,
+      "change_bp": -1.2,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-07T21:38:22.904Z",
+      "updated_at": "2026-12-08T07:29:29.450Z",
       "stale": false,
       "history": [
         {
@@ -1822,6 +1822,10 @@
         {
           "d": "2026-12-04",
           "c": 2.783
+        },
+        {
+          "d": "2026-12-07",
+          "c": 2.771
         }
       ]
     },
@@ -1831,19 +1835,15 @@
       "unit": "ドル/バレル",
       "decimals": 2,
       "kind": "commodity",
-      "value": 81.29,
-      "as_of": "2026-12-07",
-      "change": -1.86,
-      "change_pct": -2.24,
+      "value": 81.07,
+      "as_of": "2026-12-08",
+      "change": -0.52,
+      "change_pct": -0.64,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-07T21:38:22.904Z",
+      "updated_at": "2026-12-08T07:29:29.450Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-07",
-          "c": 73.5199966430664
-        },
         {
           "d": "2026-07-08",
           "c": 72.08000183105469
@@ -2358,7 +2358,11 @@
         },
         {
           "d": "2026-12-07",
-          "c": 81.29000091552734
+          "c": 81.58999633789062
+        },
+        {
+          "d": "2026-12-08",
+          "c": 81.06999969482422
         }
       ]
     },
@@ -2368,19 +2372,15 @@
       "unit": "ドル/oz",
       "decimals": 1,
       "kind": "commodity",
-      "value": 3803.4,
-      "as_of": "2026-12-07",
-      "change": 20.1,
-      "change_pct": 0.53,
+      "value": 3812.6,
+      "as_of": "2026-12-08",
+      "change": 27.8,
+      "change_pct": 0.73,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-07T21:38:22.904Z",
+      "updated_at": "2026-12-08T07:29:29.450Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-07",
-          "c": 4082.39990234375
-        },
         {
           "d": "2026-07-08",
           "c": 4140.7998046875
@@ -2895,7 +2895,11 @@
         },
         {
           "d": "2026-12-07",
-          "c": 3803.39990234375
+          "c": 3784.800048828125
+        },
+        {
+          "d": "2026-12-08",
+          "c": 3812.60009765625
         }
       ]
     }
