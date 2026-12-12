@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T20:39:02.105Z",
+  "updated_at": "2026-12-12T10:55:50.003Z",
   "fixtures": false,
   "alerts": [
     {
       "id": "nikkei",
       "name": "日経平均",
-      "change_pct": -3.22,
+      "change_pct": -3.76,
       "as_of": "2026-12-11",
       "source_url": "https://finance.yahoo.com/quote/%5EN225"
     }
@@ -17,13 +17,13 @@
       "unit": "円",
       "decimals": 0,
       "kind": "index",
-      "value": 57888.1,
+      "value": 57564.6,
       "as_of": "2026-12-11",
-      "change": -1925.92,
-      "change_pct": -3.22,
+      "change": -2249.43,
+      "change_pct": -3.76,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-11T20:39:02.105Z",
+      "updated_at": "2026-12-12T10:55:50.003Z",
       "stale": false,
       "history": [
         {
@@ -544,7 +544,7 @@
         },
         {
           "d": "2026-12-11",
-          "c": 57888.12109375
+          "c": 57564.609375
         }
       ]
     },
@@ -570,13 +570,13 @@
       "unit": "円",
       "decimals": 2,
       "kind": "fx",
-      "value": 161.378,
+      "value": 161.56,
       "as_of": "2026-12-11",
-      "change": 0.284,
-      "change_pct": 0.18,
+      "change": 0.466,
+      "change_pct": 0.29,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-11T20:39:02.105Z",
+      "updated_at": "2026-12-12T10:55:50.003Z",
       "stale": false,
       "history": [
         {
@@ -1097,7 +1097,7 @@
         },
         {
           "d": "2026-12-11",
-          "c": 161.3780059814453
+          "c": 161.55999755859375
         }
       ]
     },
@@ -1107,20 +1107,16 @@
       "unit": "%",
       "decimals": 3,
       "kind": "yield",
-      "value": 4.92,
-      "as_of": "2026-12-09",
-      "change": -0.09,
-      "change_pct": -1.8,
-      "change_bp": -9,
+      "value": 4.93,
+      "as_of": "2026-12-10",
+      "change": 0.01,
+      "change_pct": 0.2,
+      "change_bp": 1,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-11T20:39:02.105Z",
+      "updated_at": "2026-12-12T10:55:50.003Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-06-11",
-          "c": 4.45
-        },
         {
           "d": "2026-06-12",
           "c": 4.48
@@ -1636,6 +1632,10 @@
         {
           "d": "2026-12-09",
           "c": 4.92
+        },
+        {
+          "d": "2026-12-10",
+          "c": 4.93
         }
       ]
     },
@@ -1652,7 +1652,7 @@
       "change_bp": -1.3,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-11T20:39:02.105Z",
+      "updated_at": "2026-12-12T10:55:50.003Z",
       "stale": false,
       "history": [
         {
@@ -1855,13 +1855,13 @@
       "unit": "ドル/バレル",
       "decimals": 2,
       "kind": "commodity",
-      "value": 76.85,
+      "value": 77.2,
       "as_of": "2026-12-11",
-      "change": -5.06,
-      "change_pct": -6.18,
+      "change": -4.71,
+      "change_pct": -5.75,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-11T20:39:02.105Z",
+      "updated_at": "2026-12-12T10:55:50.003Z",
       "stale": false,
       "history": [
         {
@@ -2382,7 +2382,7 @@
         },
         {
           "d": "2026-12-11",
-          "c": 76.8499984741211
+          "c": 77.19999694824219
         }
       ]
     },
@@ -2392,13 +2392,13 @@
       "unit": "ドル/oz",
       "decimals": 1,
       "kind": "commodity",
-      "value": 3741.7,
+      "value": 3743.7,
       "as_of": "2026-12-11",
-      "change": -4.1,
-      "change_pct": -0.11,
+      "change": -2.1,
+      "change_pct": -0.06,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-11T20:39:02.105Z",
+      "updated_at": "2026-12-12T10:55:50.003Z",
       "stale": false,
       "history": [
         {
@@ -2919,7 +2919,7 @@
         },
         {
           "d": "2026-12-11",
-          "c": 3741.699951171875
+          "c": 3743.699951171875
         }
       ]
     }
