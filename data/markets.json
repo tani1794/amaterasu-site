@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:41:33.272Z",
+  "updated_at": "2026-12-13T17:18:14.906Z",
   "fixtures": false,
   "alerts": [
     {
@@ -23,7 +23,7 @@
       "change_pct": -3.76,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-13T02:41:33.272Z",
+      "updated_at": "2026-12-13T17:18:14.906Z",
       "stale": false,
       "history": [
         {
@@ -576,7 +576,7 @@
       "change_pct": 0.29,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-13T02:41:33.272Z",
+      "updated_at": "2026-12-13T17:18:14.906Z",
       "stale": false,
       "history": [
         {
@@ -1114,7 +1114,7 @@
       "change_bp": 1,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-13T02:41:33.272Z",
+      "updated_at": "2026-12-13T17:18:14.906Z",
       "stale": false,
       "history": [
         {
@@ -1652,7 +1652,7 @@
       "change_bp": -1.3,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-13T02:41:33.272Z",
+      "updated_at": "2026-12-13T17:18:14.906Z",
       "stale": false,
       "history": [
         {
@@ -1861,7 +1861,7 @@
       "change_pct": -5.75,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-13T02:41:33.272Z",
+      "updated_at": "2026-12-13T17:18:14.906Z",
       "stale": false,
       "history": [
         {
@@ -2398,7 +2398,7 @@
       "change_pct": -0.06,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-13T02:41:33.272Z",
+      "updated_at": "2026-12-13T17:18:14.906Z",
       "stale": false,
       "history": [
         {
