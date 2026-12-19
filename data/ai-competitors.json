@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:34:14.265Z",
+  "updated_at": "2026-12-19T15:45:41.153Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -24,10 +24,10 @@
   "matrix": {
     "OpenAI": {
       "新モデル": 40,
-      "資金調達": 13,
+      "資金調達": 12,
       "提携": 1,
       "規制": 17,
-      "その他": 110
+      "その他": 114
     },
     "Google": {
       "新モデル": 6,
@@ -37,11 +37,11 @@
       "その他": 17
     },
     "Anthropic": {
-      "新モデル": 14,
-      "資金調達": 21,
-      "提携": 5,
+      "新モデル": 15,
+      "資金調達": 24,
+      "提携": 6,
       "規制": 8,
-      "その他": 135
+      "その他": 139
     },
     "Meta": {
       "新モデル": 4,
@@ -100,14 +100,261 @@
       "その他": 8
     },
     "その他": {
-      "新モデル": 9,
+      "新モデル": 11,
       "資金調達": 15,
       "提携": 2,
       "規制": 22,
-      "その他": 121
+      "その他": 122
     }
   },
   "items": [
+    {
+      "id": "b0fe1d7f278db5f6",
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Axios",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+      "published_at": "2026-12-19T15:07:26.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "ca95d28e98537a71",
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Axios",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "published_at": "2026-12-19T15:05:31.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "62ac0a4ffafce5f9",
+      "title": "The year AI got better, and the backlash got worse",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published_at": "2026-12-19T15:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "cb43a8b04e1f5de0",
+      "title": "OpenAI says its researchers struggle to understand decisions made by AI agents",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Anadolu Ajansı",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5",
+      "published_at": "2026-12-19T14:31:46.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "8d0f4c5f9c538308",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Interconnects AI",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+      "published_at": "2026-12-19T14:24:43.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "0f2fc173736fa391",
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "infoq.com",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02RUxHeWplbG1GaGpsei1kbjBFV2pGZk1JYnh1SFc0NFZxY3BIX29UQWtzbDd5dWQzVWNadW9lRnZrZWxtOFRaMDE5bV9NWE5UbnpMZEZPWjNacUREMTdJR29hZ0NremRUa3NR?oc=5",
+      "published_at": "2026-12-19T14:18:13.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "eec795efd12e5a4b",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "company": "その他",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Guardian World",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "published_at": "2026-12-19T14:00:38.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "e6d959b1ae835dec",
+      "title": "Of course AI can’t make GTA VI",
+      "company": "その他",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published_at": "2026-12-19T14:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "f5ec18dd5b550ac2",
+      "title": "A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Futurism",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUc3SG1MYm9fZkRPS3d5dXVkZmh4M0VCY2dxbmtabTRma3FGMzJSX1RKa3RkQ1pzM051UUJpNFFfa2haZzVvaXI4T0FSVV9XZGIwR0N6bVNOX25ZdjJIeUZMQVloOWtGTE9xOFJhYmNCOFY5azNBaTdPUUxiQ3JTVTd0Q200SFRLN1JCQlZjZW1tNHZlQXVTX2NDLTg4djJlcEdKa042QQ?oc=5",
+      "published_at": "2026-12-19T13:49:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "d90ab03f30e9f3eb",
+      "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock",
+      "company": "Anthropic",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Investor's Business Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5",
+      "published_at": "2026-12-19T13:39:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "d29b64ce28762584",
+      "title": "OpenAI's screenless future",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "LinkedIn",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSW5XZ0c0MXpxZXotVU9EWk5XT3ZjQ0RhNlJWbnctX01EQmRpRFIzZ21Md2p1bG9BckN2ZDMxazZncnMwbEFObjZCWVZTVjZETVllZGxLLVlJSEY1emlFN0pIRDZSZ0FmQ2gtR2lxMXQzbEVrdlNsYnVtS3FoQ3hKRnEtckQ?oc=5",
+      "published_at": "2026-12-19T13:30:06.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "1ca25eeab5b53ef4",
+      "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+      "company": "Anthropic",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVpFUGJuaGZjSDBtTVgybmhBVElmaGRud3o3c2QxdWQ4b3luNXJDRGhNdVB0ajJ0alpYcm1XSE5MTzcyQTZuZTJsQm01WVVVMHFQbnkzcXg2Z2hmNmFHOUJPdlBNWUpBUmNNMkFtUHVPSkV0QVpVQ3RDSmVhdHpIY2xBZ0x3UDA3ekVYNVhVdTdHLTZTbTFzVngwd2xuTVp4bDFSeDRXQVdMWWU3bHpSajlzT1JOdw?oc=5",
+      "published_at": "2026-12-19T13:30:01.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "0f7bb5c2b58e82bc",
+      "title": "Analysts Jump On The Anthropic Love Train",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Seeking Alpha",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVZBdlBCU1ZDUE1hX3lSN3lKX2FBdGUzemNqVEg3ZHpUZnU2TEM0a2I0NWV6dUY1ZG5MaEhhZU5JdGxWNDFKRk9Oc2pUcy1ZemRxcll5Y0JQZ0NoM0x5cmh6WFFYNHlZcEtaUTdVaEZxY0tzV2JoMDdLTDAxazdYSkpjUWI?oc=5",
+      "published_at": "2026-12-19T13:30:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "628588c4c4ef8887",
+      "title": "Our favorite Installer things of 2026",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published_at": "2026-12-19T13:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "fb20a92c7ce33272",
+      "title": "Anthropic-Nvidia deal rescues chip stocks, easing market worries",
+      "company": "Anthropic",
+      "type": "提携",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Detroit Free Press",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5",
+      "published_at": "2026-12-19T12:04:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "57c8f2d7a1e935ef",
+      "title": "Why is the world fighting over AI chips?",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+      "published_at": "2026-12-19T11:30:48.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "b74366f2dfbf72e6",
+      "title": "OpenAI CEO Sam Altman's home struck by gunfire, days after Molotov cocktail attack: Police",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYlk3cFJkWnNMMHloVFZSQ2pIelpHUWxJbndOeWdiUVcxdXBncjcxdmU3cEUtczJBSV82MUc0LTFRdkJ4NmZpZmZUMUdmU1NJc3hMSlRUSU43RW5VN1pjVzJqSm83OWZiakt4TTQ0bHgwR0hYVkJUaTB1QUlnRUxFQzB1YngzOVoxS0pOYkFzUHpHQVFvcHN1SjFVONIBoAFBVV95cUxOSmg3TE42d3BRemlRWXU4al9ZU0p5eEtCeE4yNzNiaE1oTDB5MHZBMDVDNTUxUjl0dzdma2VWcDkyTUNMRnJoNlJobXNLU0t6NUdXbXNkMWdUa2NDUk4xZ2loSjY2TURtTXkxMTNtd3ptU1VUemYyVG93QWt1ZkNvdEp1aDQ4UVY5RDRwUXRSRGZsdmNJalpyeHVBRkxpbW1v?oc=5",
+      "published_at": "2026-12-19T11:09:58.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "83fc28f744ae8c5e",
+      "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+      "company": "Anthropic",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Endpoints News",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+      "published_at": "2026-12-19T11:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "abe32fd02a47355a",
+      "title": "Anthropic announces price of $83 per share for IPO",
+      "company": "Anthropic",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+      "published_at": "2026-12-19T10:46:56.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "0fb038afb27dc333",
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -119,6 +366,19 @@
       "source": "NPR",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
       "published_at": "2026-12-19T10:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "1011da5d0597c78f",
+      "title": "What is Rattle, Anthropic's new programming language? A Rust-like research language that proves code correct",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Nacionale",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEQzMU00d19TS2Q3V2RkVThpRkFzVU9IRURwdEJIdG5uRnBaV0RnUUhyRklHM3ViSlJsbXlvaVcwbXk0MmJZdmY1dlZfcGxOWGRLQWRQLWxmaWtCYzJPcUNRRWlFcXN2XzRveHRNSjJXdU1tYW10eklaZl80Qmd4S0N5eTVQZlQzaFFMdk92NG9Ua2NtU0N1bjctYWxSOWVyeGl5MTF1SXE5aTRDcFVsTjd3?oc=5",
+      "published_at": "2026-12-19T09:32:24.000Z",
       "analysis": "rule"
     },
     {
@@ -288,6 +548,19 @@
       "source": "Mission Local",
       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkxlQ3NhU3RsbUdKU1paejE1aWRkY3pXbU5JdlQxbVUzMzZBSEpLZzlwNmVadnF4QXRPTmZFal9QOTd3anF4d3FGaEI2SW5xcG5pdm5naEhWTzR3c0RoU3JSUy1iNDBZbXJMSW5WWm5UYW53RFJkT1JTVjlMQ2FjX095bnA5R0dGQm81ag?oc=5",
       "published_at": "2026-12-19T01:28:16.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "65c52a6a031833da",
+      "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay.",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2pheVIwUXpURm1DakhDaFQwN2FZczFMWTloSTdKa3hyTFlybklWNEpqekF1LTcxaU9IWlhOVk5MNEJ1VlItdkczbkM2NXBhZmdURzhEeFM2ejl1Y2l1OFRiVVZlSzNuZm5Xa2xXZjlUMFlXZlRpcG85dG4tTDZQVTZPWnVjdEE1Z0pVcEZJeTZOYlJCUU52M0RGZ0JhY1dsMkVlaERveVBMbXRq?oc=5",
+      "published_at": "2026-12-19T00:32:00.000Z",
       "analysis": "rule"
     },
     {
@@ -7984,84 +8257,6 @@
       "source": "Barron's",
       "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmR5UzhTYkZjNXRkQmRzLURnRV95S1V0M2dTZDFFcEwwX1NnVl9BVU1PdzVNOW5XOEFCY1FHeWlJWDA0eUM1dEpCRGhYcU5GUVMxWlhxQjh5alFqNVBuNVhHQkpXNEV3YUMzaEljNzIwWm9oMkg5bmZQUDgydUtWOFYtN0k?oc=5",
       "published_at": "2026-12-12T16:18:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c7540059882b1552",
-      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
-      "published_at": "2026-12-12T15:03:36.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "1ed7e9e6fec6654b",
-      "title": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock?",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1zQk90VHhfbXRxbVlORnRMMUJvZzBnYmZJQVpwck9DU2tWb1dNUVRPOWYxZFBuOWduX05DdVA1eElvRFNaNEVzMlRHTUQzVUIzcXZfS1FqMTZicHd0emF5Ylg4VHY5WGVCUHJQXzRhbHMtZndhWlhjdzRHNHJSSWhyWjVWdlpzeGZj?oc=5",
-      "published_at": "2026-12-12T14:50:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "01d128837e0f927e",
-      "title": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me.",
-      "company": "OpenAI",
-      "type": "資金調達",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGtlZ3Qxa3pLcnNoYjZCVWs2UEo2VzFTdFMzVU9KQXg3LW9UNURIeEIyVWdaZUwwWDkxUEtxQ3B2TjI0VU9FOUV5ZldmYVhweVlYTnlGeDRXWThBTXBXelRqempNWEdoUWhjTGc0SERqRHBvS2tuUzZYWkNtWmtiV2VodTZGUEhWT3NKb1M4RjdZTU9rc1BnZlVwczJpZzhiX0tPZWFpSXBQckZlc2x3Ng?oc=5",
-      "published_at": "2026-12-12T13:31:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "9c0cc9ca99e5d43f",
-      "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\"",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "CBS News",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
-      "published_at": "2026-12-12T12:49:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "07849044ed341fbd",
-      "title": "OpenAI’s Big Customers Are Pulling Back on GPT-6.2 Astra. That’s a Problem for Oracle Stock",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGliSlBPQlRPbTRIa296aWpnZXE2anlyM3gyMjhPdzI0Qi1tdDBrZ2cxNlBGaktoYWV0WjNCcDlIbFVQY00ydnY2MC0tcVhhdWJjMTJMcm1sLVdfa0pIZE03dFh4TU9JR3FaX09rZm0wM05GT2dOR2dpcEJuZXYxWTZQcmlJekpRMF9qdUVCTTdtMl9QLTFJOFRpTzFXQQ?oc=5",
-      "published_at": "2026-12-12T12:43:19.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c4d283eb67132a0e",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "published_at": "2026-12-12T12:00:00.000Z",
       "analysis": "rule"
     }
   ]
