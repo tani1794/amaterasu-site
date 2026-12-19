@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:29:00.425Z",
+  "updated_at": "2026-12-19T04:44:33.691Z",
   "fixtures": false,
   "alerts": [],
   "instruments": [
@@ -15,7 +15,7 @@
       "change_pct": 1.2,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-18T23:29:00.425Z",
+      "updated_at": "2026-12-19T04:44:33.691Z",
       "stale": false,
       "history": [
         {
@@ -562,13 +562,13 @@
       "unit": "円",
       "decimals": 2,
       "kind": "fx",
-      "value": 161.779,
+      "value": 161.496,
       "as_of": "2026-12-18",
-      "change": -0.365,
-      "change_pct": -0.23,
+      "change": -0.648,
+      "change_pct": -0.4,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-18T23:29:00.425Z",
+      "updated_at": "2026-12-19T04:44:33.691Z",
       "stale": false,
       "history": [
         {
@@ -1089,7 +1089,7 @@
         },
         {
           "d": "2026-12-18",
-          "c": 161.7790069580078
+          "c": 161.49600219726562
         }
       ]
     },
@@ -1106,7 +1106,7 @@
       "change_bp": 0.8,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX",
-      "updated_at": "2026-12-18T23:29:00.425Z",
+      "updated_at": "2026-12-19T04:44:33.691Z",
       "stale": false,
       "history": [
         {
@@ -1644,7 +1644,7 @@
       "change_bp": 8.7,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-18T23:29:00.425Z",
+      "updated_at": "2026-12-19T04:44:33.691Z",
       "stale": false,
       "history": [
         {
@@ -1873,7 +1873,7 @@
       "change_pct": -0.56,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-18T23:29:00.425Z",
+      "updated_at": "2026-12-19T04:44:33.691Z",
       "stale": false,
       "history": [
         {
@@ -2410,7 +2410,7 @@
       "change_pct": -1.59,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-18T23:29:00.425Z",
+      "updated_at": "2026-12-19T04:44:33.691Z",
       "stale": false,
       "history": [
         {
