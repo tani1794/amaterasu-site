@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:45:34.546Z",
+  "updated_at": "2026-12-20T07:49:56.967Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -23,18 +23,18 @@
   ],
   "matrix": {
     "OpenAI": {
-      "新モデル": 40,
+      "新モデル": 41,
       "資金調達": 13,
       "提携": 1,
       "規制": 16,
-      "その他": 110
+      "その他": 112
     },
     "Google": {
       "新モデル": 6,
       "資金調達": 0,
       "提携": 2,
       "規制": 3,
-      "その他": 16
+      "その他": 17
     },
     "Anthropic": {
       "新モデル": 15,
@@ -103,11 +103,102 @@
       "新モデル": 11,
       "資金調達": 15,
       "提携": 2,
-      "規制": 21,
-      "その他": 129
+      "規制": 20,
+      "その他": 132
     }
   },
   "items": [
+    {
+      "id": "a28088abdf03ab50",
+      "title": "OpenAI says researchers struggle to follow their own AI agents",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Türkiye Today",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzJxWjRVd3luemN2OVkxOFBwSE9ZWGV2Nk14aVVPeVEwOFQwQkM0c2dlaXZoenMwa0JxMzlsNnZSbWlpczdvNDNHVnFhckNaaFEtVWpLYk1pclVtbWdTM3FMSVB1cjlEdjkzN0QtUGZEMjFFbHlMZ05YU3pEUUkxSmJDY2JzN0xKUzNRZkpqVlp3dUs2WVduQkRzaFBaYUhSbWE0M2ozVHdsNTJwdXVNbzVR?oc=5",
+      "published_at": "2026-12-20T07:32:21.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "3c93fa9531ee1f69",
+      "title": "Anthropic's 270 Biology Conjectures: 4 Have Early Evidence",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT28xWEphNUdBRnpKLW00akprNEtSMko5TVRTUTdQcy1INHJoa0lHUGRpYnUtX2NuVlRXVjkycXAtU3RsZVFNWUJBR0ozTTBEWXU0eE9UaGJNSnJ5V1dnUlpRX1Z1Zy1kYkw4RWd5TFZKQkdzV1h5ay1yZi12Y05xdXZ5djBVc0Q3SjM1WHVyOVJwcmhKRjhveWtSSFRXb3FnR2c?oc=5",
+      "published_at": "2026-12-20T06:18:17.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "d9cf099160fcf92a",
+      "title": "4 State AGs Cite Ex-Staff on OpenAI, Anthropic Safety",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZzbVlVMXdXU05MMDFOdDd1MjQtVkdKMnp3TjhKWHFPbFBTRTl1V25vNjlzWWJVVHlFNzdkTmlCQ2ZZaW1zTWcwcFRrenpOSHo3amlWXzY2R19CUWh5Yk0wRHM1eWZVLTVsYjBfZkhhbVdmdHZuOXFqS1NVUDdrcTlza1dZZ21BMG1GdlRyQUZQR2EzaERJ?oc=5",
+      "published_at": "2026-12-20T05:13:17.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "56b09aece04d66db",
+      "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Defiant",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTczREpMaW0zUEFYQ0FDQm5YMmFrQUZLWHM2aUdkV2hPVnBuS1BreWptaDdodjJrbHBaY1NEYmZvazNwVmF6MDBZM2lHdEFPWl9pZVpkT193bUlTRkxDYW5XRHBHaG8tZmJOQURYT1RnYlJKVGRZSEc0WS1aM3J0MHJHYm1NcmVFdVJBVDdUbTN3TVQ1aER2V0NKMURManM?oc=5",
+      "published_at": "2026-12-20T04:24:06.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "311f0a84d8aa86c7",
+      "title": "モノタロウ、顧客はAIエージェント 変わるサイバー空間の「人間中心」",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tMC02R21EbjF3ZEMwa2hQNWR1VWotc0lISUtzREdycnBacUNkd2F5eVMyZ1BxUFVsb3ZtZ2didzA3Q25NSzZwdVVvSlJfdEpNR1JYc2t5QnEzS2hnOTBMbi1jSUREUlZDdEdidQ?oc=5",
+      "published_at": "2026-12-20T02:30:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "282956d092089d24",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Guardian World",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "published_at": "2026-12-20T02:27:23.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "e7ba1a5b61562698",
+      "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+      "company": "OpenAI",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Unite.AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5",
+      "published_at": "2026-12-20T02:05:11.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "09d9e4fd56f961ae",
       "title": "Anthropic hoards AI research power while developers fight back with a licence",
@@ -301,6 +392,19 @@
       "source": "The Information",
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
       "published_at": "2026-12-19T19:34:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "3217982f7b19f8d0",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "company": "Google",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 7,
+      "source": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T19:26:00.000Z",
       "analysis": "rule"
     },
     {
@@ -1666,6 +1770,19 @@
       "source": "MarkTechPost",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2NzUkRiUF80Ml9lQlBlTXRuX1pWMERWcHNnVE5pWnM4MjVwcTRNOG5qMXN1QmhXVkVXcmh1bVpuNUdEU3oyWldmRkVRRW05Zi14X0FOUGpZbUozVENBS1VjcnZpbU5xR1VXdHdDdWx6c2RkcWMycEpWX1k2TmRmWC04ankxMTBJMnJrNDBpSFpTQnBPeDZIdUVzWFBQWWVMaE1jc3lpVG9wdFdsSzk2dzhYWjduUEXSAbcBQVVfeXFMUEdjc1JEYlBfNDJfZUJQZU10bl9aVjBEVnBzZ1ROaVpzODI1cHE0TThuajFzdUJoV1ZFV3JodW1abjVHRFN6MlpXZkZFUUVtOWYteF9BTlBqWW1KM1RDQUtVY3J2aW1OcUdVV3R3Q3VsenNkZHFjMnBKVl9ZNk5kZlgtOGp5MTEwSTJyazQwaUhaU0JwT3g2SHVFc1hQUFllTGhNY3N5aVRvcHRXbEs5Nnc4WFo3blBF?oc=5",
       "published_at": "2026-12-18T14:43:28.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "5abce7bbea0ec62c",
+      "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5",
+      "published_at": "2026-12-18T14:09:00.000Z",
       "analysis": "rule"
     },
     {
@@ -8361,45 +8478,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0d6M1gyeGFLYnB5X0hhUEduWjBOSVNlV2ozRXNUeEJTSzhCMEJqaDRDOFdfTzJXcFhPSzd5UGZEM1Q3cUVNVHY2X2tPRVZQcWhBQnRFT2w2NU5RWXVjUDNlYkZzNG9VLXhPUFY2TUI4cTFROHVFNFl3bDd5SDV4Y3JKMUNXM1pMUVJsWFpabkl3VmVnMUVDVFdLRWdQMEVqOUpNM0I3blVUNWZJ0gGyAUFVX3lxTE9mZ1pkWDBaV05MSUg0N0JqbFlrVzN2YkVNT3hZNVdLRGY2ZnNNRUpUMElwZk5vTi1BNnl5SzhsZzJNaU5QTjc4NUZPSGt5V0owTzFCaWtXdzBkNjIta2tJeGlwMWV1TWVJSmdLdFVid0VpZzhrOExTcnBmT2tRMlpOZ04zRzdvaG1WQm1kZkV4NDBZMFVmR0t3cFY0VDVQQ1ZvZ0wxLVJzZHQ4Z2lfT2JLNXc?oc=5",
       "published_at": "2026-12-13T08:15:53.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "cd4ca2d3782f4746",
-      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-      "published_at": "2026-12-13T07:47:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "aaa1fbc8efd19050",
-      "title": "AI Data Suppliers: 1,950 Links Tie OpenAI, Google",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "shattered.io",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1Fsdnlfb3dLbnJ4M3Yyc2h6NHVGVDRzbEd1NUUtdUM5enF3UHA5RWcxdUVuWVdSRTk2NV83elExNVZxWkZzNE0zR2p1SVQ4OUpxUzNNTkNYNExDSXRCTUxaOGJCTXlOdXR3al85aTBJMzVVamZjTGgyOFJQQ2VYT25DM2VOVi1zTE9KT1F0LWRnRVktODBnT3lUNkZKVjdn?oc=5",
-      "published_at": "2026-12-13T05:16:08.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "564005f230ad7667",
-      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-      "company": "その他",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Guardian World",
-      "source_url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-      "published_at": "2026-12-13T03:46:04.000Z",
       "analysis": "rule"
     }
   ]
