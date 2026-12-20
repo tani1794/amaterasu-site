@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:49:56.967Z",
+  "updated_at": "2026-12-20T14:14:43.886Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -24,13 +24,13 @@
   "matrix": {
     "OpenAI": {
       "新モデル": 41,
-      "資金調達": 13,
+      "資金調達": 14,
       "提携": 1,
       "規制": 16,
-      "その他": 112
+      "その他": 115
     },
     "Google": {
-      "新モデル": 6,
+      "新モデル": 5,
       "資金調達": 0,
       "提携": 2,
       "規制": 3,
@@ -38,7 +38,7 @@
     },
     "Anthropic": {
       "新モデル": 15,
-      "資金調達": 24,
+      "資金調達": 23,
       "提携": 6,
       "規制": 9,
       "その他": 148
@@ -46,7 +46,7 @@
     "Meta": {
       "新モデル": 4,
       "資金調達": 2,
-      "提携": 0,
+      "提携": 1,
       "規制": 1,
       "その他": 7
     },
@@ -62,7 +62,7 @@
       "資金調達": 0,
       "提携": 0,
       "規制": 0,
-      "その他": 4
+      "その他": 3
     },
     "Mistral": {
       "新モデル": 1,
@@ -104,10 +104,192 @@
       "資金調達": 15,
       "提携": 2,
       "規制": 20,
-      "その他": 132
+      "その他": 134
     }
   },
   "items": [
+    {
+      "id": "9dc5194adc945d81",
+      "title": "Missed Anthropic? Here’s How To Get OpenAI Exposure Ahead Of Its 2027 IPO",
+      "company": "OpenAI",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmJsMGhoR3FnOGxrSk43N2U1R2pSUTRqenhFWFlRLXRoT1RxOWt5cnB1UDhjdW5zNFdaUnBRNzNMM0hhWFdFc0gtOWJGa05VMHUteWtyOTFFYUVJcVFHNXJKdlExRjhGYktHZHg5UnA0NTBRemY3czNkRXF5Zjg2bHFoMWtERzI1UF9BTXk4TzFFQUs4QThhdkJIbFBZSTJfVmNodUdDQXJZM0tmUUQzME5sZU1lMzY1d2JTVF84VHZHdE10bVNrWVVVZzkzc21qU09rYXd1d3p1dWNYYTBzblBB?oc=5",
+      "published_at": "2026-12-20T14:06:55.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "b583b5db63bb3dea",
+      "title": "Opinion: OpenAI and Anthropic’s $240M housing fund can’t fix what City Hall won’t",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The San Francisco Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlNqcnJybTBFWXFmY1RzRm0xV042ZThfZVktdEQzMnpoSTc1b0I0ZXhFMWdoMVNVMGxlOWlUc0l6aWctVFdtNDVaMzJQVGd6RVVMaTBKNFVIeUNmRVVVblo0Nm5pYlZscmc3R1V5c1R3WVk2dFBrRHM3ck1JMnhZWnFwUkZvNGd1QjFoWG5fYTZwUTJWVkVGNEFzbkRWbklsa09QdmhmVkU?oc=5",
+      "published_at": "2026-12-20T14:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "125d873a46dc2a0d",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Decoder",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSi0zUnFYV2VOakJzM3FLOEZpNFdDY0ZEeFIyYm1JMWpTUHZhd2lYUkE4cDg1UVRPLUFRUjJzaFNMa29WcVVkd0pGSzkxZmNmOGcwSkVrekhXVW5nbnc4RFd6elh6TDU1U2w4VlhtZ3ZmOC1jVHpFRTRROGpNZzFQdU9jYTNURm5wOFpLLWZiTkVfSDd4MDkycmUtUQ?oc=5",
+      "published_at": "2026-12-20T13:58:05.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "7732077dff39ae52",
+      "title": "Want to Use AI to Build Better AI? Anthropic Clamps Down on LLM Research",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "PCMag UK",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd256Y3dTMmc4UkZkRjhIMXpSVkJHdkFPb1dJOEtJVmcxRDhadzBFLTMwamRORmVma3pKenJrZ3U5eExCZ1pvMTJIazlYemFhZ18ta0RUNkFIcGVfR2VaejY3RTFnbHVEVnZtY3RHRzhnOFZ1X1I1MHJvc1g4dEFRLXVoX1kwYWljQVZJalE2Zk9ZMVJKZVRsUmt5aUlzcWZWaGY1Ng?oc=5",
+      "published_at": "2026-12-20T12:53:38.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "b560c46c509ef5d9",
+      "title": "OpenAI faces harsher demands from lenders, FT reports",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+      "published_at": "2026-12-20T12:04:20.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "33ea2d2a76757e6a",
+      "title": "Apple Recap: Meta's AI Glasses Lead, Micron Deal and Trump Ballroom Scrutiny - Apple (NASDAQ:AAPL)",
+      "company": "Meta",
+      "type": "提携",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Benzinga",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1o2dUhvakFuZHh3ZXNodFlOck9IUDVLSGJGS25lV2V4TmdHczJ5X2pvZ1g3VVFrSnp1ZDV6ekxJSHpqUVNNd05uakM5VjhuQlBwZmhQOGlkMlhVcXlSbVhBVS0zbUw5dlNKOHQ1VHlEVUdIQkItUGZyNFdLZnZmZUNGRjJicG9iMXJRMkJBbG11TmVEVFVORjFuS1BoeDVZci1WWHZ2eEd6aWlQWTlQRkNHVGh5UQ?oc=5",
+      "published_at": "2026-12-20T12:00:07.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c42d35410246bad7",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published_at": "2026-12-20T11:59:15.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "689409eb866510b9",
+      "title": "Judge temporarily blocks Pentagon's 'supply chain risk' designation for Anthropic",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHFDcEJMTXZKcnN4MktaaEtWSGpMeTQtMERUcTJWSng2TktKMVRZcTZvQUVkMnJwcXA0bE44UEh3Z0pieFpoNnp3NjY2RVF5dWFqQ3M2R3A0cU9Va25kMVNsWkRzdERuZ1VVZkRfVkNNSVU5d2xNZjlqUG05eTFvaURSc2JSV0YtRjkyNEZGRkppVlVPWkdTcjNYdHlTOXZKNnZLTDZrQjlEVDBmWG1ZUE82b0_SAboBQVVfeXFMTVdrWDZKUVRCdEJvNFJHQ0Y2TXVOX0l5SDY5eW1RbUlsOEdRS1ducm9FZnc3MTlPb2lXeWY2dWNXWlRxTURRYm1abkEzcWVsTVNlYUhCZ09XSHI5S0lqczdsNnRwRWU3RE54STBzcG5kaFZhSmRlajBBVHNDZ3B3aWoxR05CbXFOY2kzc3hYMGN2OHFPRHp3SGw2b1JBbHlnbkJqS3plSHpQTGk0ZDhnTGtvY3BlSHJiLUF3?oc=5",
+      "published_at": "2026-12-20T11:34:27.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "81da68adfa01ded1",
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Financial Times",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
+      "published_at": "2026-12-20T11:00:01.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "a9d749a1fe8ce93e",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "WIRED",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3NuX1pkSmpFYVhhdkh4NGpqOFFiSXhVTmhYU0Z3cVNVTm1XUk1Rc2VQaGphS2QzNVU3Zy1TLWEzdG4zTjZUb3JYeEVqTXd5MVF4WG9VNGxtbXNIdUh2YXUtWVh1eFhUQXJVb05MQ3NfN0xCMlN1TlowTjlpNEpmeXBWa2FXVHdLUmp4NmlNMUlsbGNwcms2d1FYaw?oc=5",
+      "published_at": "2026-12-20T10:30:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "7585db83a86a4834",
+      "title": "OpenAI Makes Pivotal Bet on Voice Interface",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGtPcUktOG5TNnl2UzEybW9XT0VQT0VUYzdScGFTZmVtNnVpSm1jRGFBY0pyQmlzajB3dTF2NG5ueHUzUW8wel9pRTRvNHBsSXpyREdGQzUtc0Y3ZkJHNjd0Rmo4Ny0zNzNteUFCeHpGTzVqTGtsUldHVGhubXotTUVnOW82V0RmSmtCNA?oc=5",
+      "published_at": "2026-12-20T10:13:05.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "dc4d8b8b25249b8e",
+      "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Gizmodo",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc29pZUlvc1hrWG05SzBValB6clJMcmZFY1lkX1pEcENaUVlyN3pyTjRqemg5emVxaUVEWGFuSnFNQ2JSd05rb1prTlA5bHVVMGZUbldiM19fSERxcGpvZGx3X09sUGxJMjBhRVRtN2NXQ0dXa2VMSklFZTJCaEpnSTdia2UtQ1Q3R3VsUlZkWWlDbEx1VU9LYUxIN0lDNlBwTWV3VDU4SjRZTnNtMjVR?oc=5",
+      "published_at": "2026-12-20T10:00:48.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "7ddcc61420099927",
+      "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0owa0FOWDhSdno3Yy1jaWdQU0tNbVF5NzZVdTliVDZDLVNFVU9kQ0pNS3luemhKbVI4ZHFuXzBITjRLYnpGNGVXUVpHTERDTWxFV2h3VXpfNHV2SUtpMWZWekozeW1zQm1qanp6STA5bXN2QmlNaVJkR0lGU2tfUXpnVlFZMlVXU0RELXEtOA?oc=5",
+      "published_at": "2026-12-20T09:30:10.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "e1dc1a9a7773788b",
+      "title": "Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push",
+      "company": "Anthropic",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONndERDhNMmVTMzdPSlY2TEtqeWdsajQxNWZ1aEpHRmx2c2pJeFNEYUIyQk9WV1pPcGdWeGc1b2dZZ1VjdFQ3QkFrSlZuaDBNamI0bS1tM1hySi1JQm1ZeENneWh5M0EyV0NoTTJwcHB0dnM4WE01dk9XWW1lVU50bzk5SUhaOERFbVRsYVhyNV9mVmo2RGVqXw?oc=5",
+      "published_at": "2026-12-20T09:07:17.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "a28088abdf03ab50",
       "title": "OpenAI says researchers struggle to follow their own AI agents",
@@ -145,6 +327,19 @@
       "source": "shattered.io",
       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZzbVlVMXdXU05MMDFOdDd1MjQtVkdKMnp3TjhKWHFPbFBTRTl1V25vNjlzWWJVVHlFNzdkTmlCQ2ZZaW1zTWcwcFRrenpOSHo3amlWXzY2R19CUWh5Yk0wRHM1eWZVLTVsYjBfZkhhbVdmdHZuOXFqS1NVUDdrcTlza1dZZ21BMG1GdlRyQUZQR2EzaERJ?oc=5",
       "published_at": "2026-12-20T05:13:17.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c95a8729520fe3c3",
+      "title": "高市首相がG20で示した先端AIのリスク対応方針―広島AIプロセスと安全性評価結果の共有（佐藤仁） - エキスパート",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo!ニュース",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmc1TjR2em1LdzRVWk1rZU1EeEZrQ3ZQVk45UVFkeXoxUEkzbTRlUl9MRF93SHU3U2FaXzVPRC1LaXZwR2MwVldLTXlLT0pLR2VKNlI5RFZObEx2MkJ6UTRlMGwxVGpYZ1BVd3AzYk10VS13Zmx1ZjRIY2FBd3ZxMG5KYTVUR2Rk?oc=5",
+      "published_at": "2026-12-20T05:01:37.000Z",
       "analysis": "rule"
     },
     {
@@ -200,6 +395,19 @@
       "analysis": "rule"
     },
     {
+      "id": "8c5659e3d5571f34",
+      "title": "AIバブルは終わり4つのデフレを残す 世界恐慌が伝える悲劇の始まり",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51aDFRRFM0dHpjVGhndHZqWWlGRFQ5TXpZYTFNc1RCeXY1Nng0RzVpX1h5MlNmMFFfYWlQM2ZnWmtqNnM1TEU5NDlZaGoySjdTXzhsbEs5dXNGVVp5Y3J6NV9sQXdNdkpqWlBaeg?oc=5",
+      "published_at": "2026-12-20T02:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
       "id": "09d9e4fd56f961ae",
       "title": "Anthropic hoards AI research power while developers fight back with a licence",
       "company": "Anthropic",
@@ -210,6 +418,19 @@
       "source": "Startup Fortune",
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGRVTGZJbmd6MXc4dm05cmNScU5LN19hb0xrUUVXN19pVFR3dWU2c3dWenNuT1B2eGZJYmxvZHBlbDFfVm5SU1NLWkFaZUR3amJZaTVnaGFKVlR1NjNIeXE0UFJVTUNJY0FjU0RyN0Ztb1dodGN6YW80WDk3T2p0VE5KOUJnVXpFUlJhWkpxV1EyOFcydE1Dd2pNVHNEcllGSTNjUmZrYXk?oc=5",
       "published_at": "2026-12-20T01:20:49.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "d4790e1f4aca8643",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "published_at": "2026-12-20T00:40:33.000Z",
       "analysis": "rule"
     },
     {
@@ -365,6 +586,19 @@
       "crisis_score": 2,
       "source": "日本経済新聞",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CRlBiY3lrWlpEM2U1M3BYYVFjVFBHUkJ2M2lmUEFSaGpBaWhWcllzMFQxZm1iOW1ydnpvaDdoelA4LU44WFZSLWNIN2dRanV1NFV1N1NaXzc0dDBzeXZ4TTJCS3MtdlJBNUM1Mg?oc=5",
+      "published_at": "2026-12-19T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c0c2868fc9d4c9b9",
+      "title": "長崎県の公立教師、ハーバード大に留学 最高峰で追究したAIと教育 長崎北高校の上村洸貴教諭",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52cVJ3aFdCOUFUd0g0c19RUmtDSmlJM2lVMU8tdng2dTFlYXl1V2JURTg5VFBwcFdla0t5WXEyYkZreE1QRXlkMHlIcGUyZXVwd0xhWnRWNFBfVE9zaEYzdmRuQmVSX3FtRlEwSA?oc=5",
       "published_at": "2026-12-19T20:00:00.000Z",
       "analysis": "rule"
     },
@@ -8296,188 +8530,6 @@
       "source": "TIKR.com",
       "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYUZwR0VITDg1UDdnTDNKbmVRWjVFbDZGckdtVW1vVlpKSGNXc3VNcGVCME02NTZKNEVTVEl3RmhEZ0o1OGJmZjdqaXhEUWlaejRrV25qSHF0UHp0UWREWWtlWXBvNE8tMktpNU82LS1iOXYySkNtQ2VjVUt6SlJFanI0dEtvN2xwd3hzclJtbG1rVk5sTmx6NjZNUEpZel80Vi1XWG53TEFpcTFuLXRCa2xvMzllejUxdzVybFpOajhRcWRNQy1HblVTOGttbDlRTE1xT0dZcG9jSGllM1pBUEIxVkpDVjNsdlhFYzdrZmI?oc=5",
       "published_at": "2026-12-13T14:15:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c62b4857df8ca9c3",
-      "title": "The AI race's ultimate endgame: One company",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Axios",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5",
-      "published_at": "2026-12-13T14:10:18.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d2cb1b3bd1c3250a",
-      "title": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3hwdXJsSlhPcVJvalpldkduZkdJVlhZNGI4NThRaE13aHN3aU55N2lydWREa2R4MVlkSHRpaU92cU5HWFBFOGtNM25yMTJFOG5XY0ZWcElickdKY1h1Mmh5dWJncGd5YU85cU4wMHg0SkI1aHdfVUxHQlgxT2NUcWp6M2ZxVHl4NTYyNXNERHFDNkRSWmpfWFFvazVOYlJTNUE?oc=5",
-      "published_at": "2026-12-13T13:54:23.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ea9402caaa9d659e",
-      "title": "From Broadcom’s AI Surge to OpenAI’s GPT-6.3 and More: This Week in Tech",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Benzinga",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0FfSFdNU2JkRFlrYVRLRDZ0dkRIUlhpclRKbHV2b1Z2MkNsMG44X1VTdmdBbzJ0SkZQUFBOQ2YzNVJiZlVDUnFxdGZ6bFBqQ1ozWG9pWHhGb3JEeVVPbWpnV1d6TUJOa1gtdmpkX1MzSG1pOTJPWktiUWVIdGptZERYazg1V3JKMHlfa3ZtbU9ZZw?oc=5",
-      "published_at": "2026-12-13T13:10:41.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d16dab9d77944018",
-      "title": "Britain's Burnham heads to G20 with ambitious AI aims",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
-      "published_at": "2026-12-13T12:52:44.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "0949b1a41cca54c1",
-      "title": "Anthropic's Claude now lets you turn artifacts into apps",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Mashable",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOEh5SzRKaG8yT3M1czlwM09oU1gxQlFrdFB6b3lBQ0RmdkxyeG5XUXNUY01CcmdMT0lpS0o1YUx2TXNJTUhjeFJaR0RuRkNVcmJERnk3a0tnQ00?oc=5",
-      "published_at": "2026-12-13T12:41:42.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "584bf9512cf40b33",
-      "title": "What OpenAI's Revenue Shortfall Means for Amazon and Alphabet",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGNfXzQwS0toNTJIRG5BbExldS1CNEtpZmd3WUdZWWljdHdPUTA0WFJzQ2kzYy1pVlFDb2JHUFdaMmdJNmZ6bjJ4Z3Bna0NDTkxzeFNrOFhYU0kxLThNSm1NMUFzLW55TmF4OVpmZGhvUWtWSEpZeHhUN1lwU0I5bURxYTBLUThVZFZWaEJtN3pqa1J1RGFZNjZ6UzVPdnIzYkR5UQ?oc=5",
-      "published_at": "2026-12-13T12:05:01.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "fe513a381fc95c2d",
-      "title": "Anthropic's Dario Amodei Rips Into His Peers, Saying They Lack a Real Understanding of the Tech They're Building",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Futurism",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkNPOTE3cHFZUUM5MTZfdDJ0a2J1VUJ0UFgtdHlxTGZFSThnR3dkTk0wbjYxR3BtZUhzTjl3WnFzLUIxdGxuV0VfVFl3ZlNCbnhuZGFmMEVuTmZnaXNZUk1hTXlHQldHSW5hZDZVMTFvUV9RVWV3cmVkVTlzQnRMS1ZTTHZiSmFINnRpM1pNSQ?oc=5",
-      "published_at": "2026-12-13T11:51:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ef48ea023105a5e8",
-      "title": "Opinion: Anthropic Is Going to Launch “a Windows Mac OS Competitor,” per Jason Calacanis. Microsoft and Apple Should Worry",
-      "company": "Anthropic",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TIKR.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU1V2ZDBuZFdyaE95VGhESE10cm1XaGpXZUNDQm9IZTU5YlBfWUNqeUdEbi1zMm9Wd0ZnTU9YQnZhdTBZQWFnUkFlVl93Um1acUpEb2FsQjMwNTJrWmpWSTVyaG1GWGFsRV9McGxtNm5qWFJReGRsZDNIMzJITFF4djlyZ0pFQ3ZVaHUwYnQ4WWc0TkZTaEhDeUt4Z2pWSDBvLXlDV2Q1NHRqcExQbENfeEdmV1pmNTZ2MVVrcXRHRE1jLWxJSnpUMzVnM1o5ekI0alozTUd0cDJXc3Nsa2JzbXNxb1h4NFRmNGVqNQ?oc=5",
-      "published_at": "2026-12-13T11:37:30.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ba77d46090e3cb47",
-      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Decoder",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5",
-      "published_at": "2026-12-13T11:22:52.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "b8d88ef0c866d3cd",
-      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-      "company": "Google",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "MarkTechPost",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNdIBpAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNQ?oc=5",
-      "published_at": "2026-12-13T10:25:40.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "51b216215b07bbe0",
-      "title": "Anthropic CEO Dario Amodei Takes Aim at Rivals on CBS’ ‘60 Minutes’",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Barron's",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbUx3Y1hqbGJBanRhNkpKNTkzRFlrTGhJa1RnSml0Rmkyb3hMWnJkekdmOUprNzdZVnYtN3lkeHNqYmloVHpfbEF1QXVlcGJPbG5qM0sxdlNKVFFfMmhVN3FHOTN0aFMwbHpVZDg2VmU3alpKTm9LdFZXbmpsZw?oc=5",
-      "published_at": "2026-12-13T10:15:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "bd869aa638f60dea",
-      "title": "I’m an investor who passed on Anthropic before its colossal IPO. Here’s why I still wouldn’t buy the stock.",
-      "company": "Anthropic",
-      "type": "資金調達",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Business Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUZzU2Q2Tzh5ZElsaUxRd1FzQ3R6OGpLcWQ4a19xSEVRVEd3OGNya1FNMWRIcklCd3l3N0JIOS1DTWJaWlJUdUFhN2hxSmFQSHFCVlZ6YmdEUHBMLU8weEZjVGNnNnN0VVo3NVNZR2lPcm9XemhWbEotU2lybzdWSWswanFNU0JHTXl3a25BMnRkNjhabnFreGFB?oc=5",
-      "published_at": "2026-12-13T10:10:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "2ade2b8cb8d0f777",
-      "title": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free",
-      "company": "DeepSeek",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Fello AI",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5",
-      "published_at": "2026-12-13T09:54:07.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "7e4892bea33865b7",
-      "title": "How much energy and water does a ChatGPT answer use? OpenAI says it depends heavily on the request",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0d6M1gyeGFLYnB5X0hhUEduWjBOSVNlV2ozRXNUeEJTSzhCMEJqaDRDOFdfTzJXcFhPSzd5UGZEM1Q3cUVNVHY2X2tPRVZQcWhBQnRFT2w2NU5RWXVjUDNlYkZzNG9VLXhPUFY2TUI4cTFROHVFNFl3bDd5SDV4Y3JKMUNXM1pMUVJsWFpabkl3VmVnMUVDVFdLRWdQMEVqOUpNM0I3blVUNWZJ0gGyAUFVX3lxTE9mZ1pkWDBaV05MSUg0N0JqbFlrVzN2YkVNT3hZNVdLRGY2ZnNNRUpUMElwZk5vTi1BNnl5SzhsZzJNaU5QTjc4NUZPSGt5V0owTzFCaWtXdzBkNjIta2tJeGlwMWV1TWVJSmdLdFVid0VpZzhrOExTcnBmT2tRMlpOZ04zRzdvaG1WQm1kZkV4NDBZMFVmR0t3cFY0VDVQQ1ZvZ0wxLVJzZHQ4Z2lfT2JLNXc?oc=5",
-      "published_at": "2026-12-13T08:15:53.000Z",
       "analysis": "rule"
     }
   ]
