@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:53:38.234Z",
+  "updated_at": "2026-12-20T01:45:34.546Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -23,11 +23,11 @@
   ],
   "matrix": {
     "OpenAI": {
-      "新モデル": 39,
+      "新モデル": 40,
       "資金調達": 13,
       "提携": 1,
       "規制": 16,
-      "その他": 111
+      "その他": 110
     },
     "Google": {
       "新モデル": 6,
@@ -37,17 +37,17 @@
       "その他": 16
     },
     "Anthropic": {
-      "新モデル": 16,
+      "新モデル": 15,
       "資金調達": 24,
       "提携": 6,
       "規制": 9,
-      "その他": 147
+      "その他": 148
     },
     "Meta": {
       "新モデル": 4,
       "資金調達": 2,
       "提携": 0,
-      "規制": 2,
+      "規制": 1,
       "その他": 7
     },
     "xAI": {
@@ -97,17 +97,56 @@
       "資金調達": 1,
       "提携": 0,
       "規制": 3,
-      "その他": 8
+      "その他": 9
     },
     "その他": {
       "新モデル": 11,
       "資金調達": 15,
       "提携": 2,
-      "規制": 22,
-      "その他": 127
+      "規制": 21,
+      "その他": 129
     }
   },
   "items": [
+    {
+      "id": "09d9e4fd56f961ae",
+      "title": "Anthropic hoards AI research power while developers fight back with a licence",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Startup Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGRVTGZJbmd6MXc4dm05cmNScU5LN19hb0xrUUVXN19pVFR3dWU2c3dWenNuT1B2eGZJYmxvZHBlbDFfVm5SU1NLWkFaZUR3amJZaTVnaGFKVlR1NjNIeXE0UFJVTUNJY0FjU0RyN0Ztb1dodGN6YW80WDk3T2p0VE5KOUJnVXpFUlJhWkpxV1EyOFcydE1Dd2pNVHNEcllGSTNjUmZrYXk?oc=5",
+      "published_at": "2026-12-20T01:20:49.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "f3ebdae91bc08cd2",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "published_at": "2026-12-19T23:05:29.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "ca9e386180564d02",
+      "title": "Former OpenAI and Anthropic staff allege in sworn filings that safety was bent",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "CASRAI",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1NsWU9lMUJoWUdjM20tTWxubXB5Q3FfYWs4c21iNFlLWHJqSzJpWVRyLTFpTzl0Q0c3bXJuWXhXZ1BNaUh3ZERzOEtpTzlDMFhFeFZxVkdTX1hUNG5ma29ySTh2cVFYRHB3UExEeGlQcXBpUVhDbUVTbHU3cl82ZWRlTU1YVTByeFE?oc=5",
+      "published_at": "2026-12-19T23:00:03.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "e8fdd02a75941bfe",
       "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
@@ -132,6 +171,32 @@
       "source": "TheStreet",
       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWlpGN1pvbW91aEFXbl9xNGNuSWk0Y2NTQ0wwSHBpaVpUSVczZEZmTFNxN21CZ09zdzlPMGk1dDZtaFk3TU1CY1BwQmd4S25hVHRQNW1yNEU1TXFGSzBXbDhGOUJnNmtzNlVjY21JZmpXcDFqYmhEcHBTV0pBYnYtWlFILWpBaVV0T1lSdWZTRDFKNGExUkJuVjBVU21qdw?oc=5",
       "published_at": "2026-12-19T22:03:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "97bd3182b4004ca7",
+      "title": "AI電力、事業者負担が世界に拡大 豪州は再エネ調達など義務付け",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdlJqaHRldmhOUG10R29QdF9ldHFMVmwwY1RnN05JWjlvX1NIR2ZLVS1UOWZ1R0hvaUZ0Y01GOUxhZ3BVcXpWWnU1aGxtQU1RdGRnU3dEZ1lKVF9aU1lWWE5LTjB1SU5QX2daNQ?oc=5",
+      "published_at": "2026-12-19T22:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "3045b72256a946be",
+      "title": "OpenAI releases GPT-6.3 Astra",
+      "company": "OpenAI",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Mashable",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+      "published_at": "2026-12-19T21:01:25.000Z",
       "analysis": "rule"
     },
     {
@@ -196,6 +261,19 @@
       "crisis_score": 2,
       "source": "日本経済新聞",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WNVVxOUlPcFhiaTJSVHNCaV9fNkVvT1ZMMDc0eWdnNzYySXFzeUxZcnZjMm44R015cVFLMFlkUmVGWjU2ZHRZZzdodFZwR0dHT0NVRmFZZ203c3dhMmN1Rjl4Y1dZVWl5ZUlLcw?oc=5",
+      "published_at": "2026-12-19T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "7eab35712426a53b",
+      "title": "フィジカルAIでもNVIDIA 独走状態を強化する新たな一手",
+      "company": "NVIDIA",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CRlBiY3lrWlpEM2U1M3BYYVFjVFBHUkJ2M2lmUEFSaGpBaWhWcllzMFQxZm1iOW1ydnpvaDdoelA4LU44WFZSLWNIN2dRanV1NFV1N1NaXzc0dDBzeXZ4TTJCS3MtdlJBNUM1Mg?oc=5",
       "published_at": "2026-12-19T20:00:00.000Z",
       "analysis": "rule"
     },
@@ -8322,71 +8400,6 @@
       "source": "The Guardian World",
       "source_url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
       "published_at": "2026-12-13T03:46:04.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "b9b358364db6b030",
-      "title": "Ray-Ban Meta AI Glasses Distribution and Training in Columbus, OH",
-      "company": "Meta",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Herald Journal",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhSMUJSUFBqbWlBX3NsdEsxNk5mMjFZVzI2ZzVBM2dsZjBDYjB1cVNYVzBPYW1zcXo5MS1YaW1WR0FhY1lLVURjaGoyOGVTdDhvQTNHTndxaTNfWVJJTGNQRDQyWGt3NVg2YkVIVjlUU1lmVllFNm5qemFNNzVONzlDeTE4UVY4TTBUTGhybDdBbTlIMDR0NTRBbngwVW54OTUtZ2k5aDhZbDNUV01BYlRDY0lSdDdsNEl6WnEtdXZpeGRZZVhSSG1DNGJKVGZBS2FQcWJvZDF1eFlWQUdMeXVlMA?oc=5",
-      "published_at": "2026-12-13T01:12:16.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c1a3c7c0f863cd0c",
-      "title": "Anthropic Model 7: 186.32 Score, R&D Risk Uncertain",
-      "company": "Anthropic",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "shattered.io",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHJucjBkWjZaU1JpSDN3dWNMR09XWnZiRUt1TUJWRkJVRTB4MWJpVEpYaG5BbmZzZ0RLSE5yb19LZVRxNVdUd2x2WE5OVF91UXJ2YkVoSVZUNXhYNWgzVmxKUVZ6TFJfY1YyU08wMlhxZDhzM2U5NXU1RjFIVUVITU92WVlRLUFCVEFvVXpVMEZCeGcwZlE?oc=5",
-      "published_at": "2026-12-13T00:24:59.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "f460d9f25c98ee6c",
-      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Scientific American",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
-      "published_at": "2026-12-13T00:20:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d6cebfcfbe6cc04b",
-      "title": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0NWODlFbnhxVFNEekxDWU1RNUozamNiSE1CV2g3OFAxbmVlUlNYU1ZhdXRkTTk0Wng5dVB6U1hiOFUxaDBGWjk5S0RKUFJuNE9IWEJuajdoR2RPMERkZnJ0d2N6cGtkdDBsSGRjTHE3SmpPRjB5T3VFcVRuNHllMFItdnl5aTh1Vk16OWc2X21kYklXRDRGX1kyZw?oc=5",
-      "published_at": "2026-12-13T00:20:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "cddc1aab26ca3714",
-      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "company": "その他",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Guardian World",
-      "source_url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-      "published_at": "2026-12-13T00:15:46.000Z",
       "analysis": "rule"
     }
   ]
