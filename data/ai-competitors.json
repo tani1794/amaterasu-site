@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:11:32.885Z",
+  "updated_at": "2026-12-20T23:16:41.959Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -24,24 +24,24 @@
   "matrix": {
     "OpenAI": {
       "新モデル": 41,
-      "資金調達": 14,
+      "資金調達": 15,
       "提携": 1,
       "規制": 16,
-      "その他": 121
+      "その他": 122
     },
     "Google": {
       "新モデル": 5,
       "資金調達": 0,
       "提携": 2,
       "規制": 3,
-      "その他": 17
+      "その他": 18
     },
     "Anthropic": {
-      "新モデル": 17,
+      "新モデル": 18,
       "資金調達": 22,
       "提携": 6,
       "規制": 8,
-      "その他": 151
+      "その他": 150
     },
     "Meta": {
       "新モデル": 4,
@@ -79,7 +79,7 @@
       "その他": 2
     },
     "Apple": {
-      "新モデル": 3,
+      "新モデル": 2,
       "資金調達": 0,
       "提携": 0,
       "規制": 0,
@@ -104,10 +104,140 @@
       "資金調達": 15,
       "提携": 2,
       "規制": 20,
-      "その他": 132
+      "その他": 136
     }
   },
   "items": [
+    {
+      "id": "cef663ce59106012",
+      "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+      "company": "Anthropic",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Help Net Security",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOck03bmlRMVVjZUIwendacGtEWDlVaFNLd3Z4cEZ5cno3YzY4dTd4b1RNRzYxSE5tT3JkWjRSWC02TkxyN19wUEloY2ptVDZaa0NUNU5yVFl6cGFEMGJGcG8ycFI2UlR3R0RhbmpEZWdtaGVIWVpRYW5ia0hVVXZEeHpoaDMzQQ?oc=5",
+      "published_at": "2026-12-20T23:12:25.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "81045733efc8210f",
+      "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+      "published_at": "2026-12-20T22:14:08.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "421d9647a72b65ee",
+      "title": "Anthropic lists on Nasdaq, with a public offering in Finland and other European countries",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Leaders League",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS24wNTZmVklCN2hFOXc0M1d5X2lNNE9rZWFaaUZ5ZnJ0RkpqWU1TU3ByWHU0VjNyYzhTanBXSy1JcWozYXRxWkU5Qk5uT3NpNGE4b2xqVnc2TFg3RGlQX1pLZ1B1aDFtRlpSQ0wtd1pGVHhwei1aSUYzV3NPcFNPb211TUFOU0FUSnpsU2dFRHUzVkl2bUY1elg5M2FJR0ViTGRTZlBPdGNOdU5ueDZVNmJ1eXFRYVV0c1pNbEh6ekJXaFkx?oc=5",
+      "published_at": "2026-12-20T22:08:52.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "db64fe8ba87f85e9",
+      "title": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish",
+      "company": "OpenAI",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
+      "published_at": "2026-12-20T22:06:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "52d0757bcdc86f78",
+      "title": "FirstFT: OpenAI faces harsher demands from lenders",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Financial Times",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHl1YlhPNWVLNzJBUUhZaUp2elc3bDZ3eW4zOEFtd2hHS2JLVVZGSks3U3ZZaDFGRkVaVkRNYkZsWUZyNVQ4cUtGQzFPaW05emh2bklkb3YyRExHcldzYWtUTW01OXdkcnlLTVhXaFpIWjIyOFBYNnBQbTZaRHpodnVfcGY?oc=5",
+      "published_at": "2026-12-20T21:59:56.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "a7de0e012d46f7b3",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published_at": "2026-12-20T21:48:42.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "b58f6db9e0471ae6",
+      "title": "US Senate passes new chip export controls",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "2026-12-20T21:05:06.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "539cd68d969e4e7e",
+      "title": "冷めたAI相場の熱狂 強さ問われる経済圏、視線は導入企業へ",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklrWGFPbkxzVV9JeUc3QTNxdDNFOEVzT1dqcFBPSlRvNFd0MXV2WnJSTWxtUjlVckR0TkdzdVE2U3V3YW04NmF2M2VpTlBuN1ZfTTZPR1VxWHBXbUpDODF4NklGSzRNQ3FmYw?oc=5",
+      "published_at": "2026-12-20T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "32c53077529c7d64",
+      "title": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任",
+      "company": "Google",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icGxwRUdyQXhVRC0xOV94NjZybzlkM1U4VDBkUXhnUEtpV3dGRk5PY3B1M0Y0WXNKTzhjY0NWRUtoT2ZFNC1GQkMzN0xBamhLMzliQ3FfWWJlemVYYmNNbmtFcnUySVNGRkdBbw?oc=5",
+      "published_at": "2026-12-20T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "2809e0ccb6dad93f",
+      "title": "日鉄ソリューションズ社長、アンソロピックと組み「あらゆる領域にAI」",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpTkw4RGZoVWtySWJLem1NaTcxQnB1VXV0aDRJZXpCcmxlRVNFUHpnc0ZLc0x4c2t4TDRickozVXA0N3IwTzRKOGxKblc3WklaN1pOZ2ZPVXFyWnJhdGNydk9ZVWJjaVNKWjliWA?oc=5",
+      "published_at": "2026-12-20T20:00:00.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "d3620105b7dcc358",
       "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
@@ -118,6 +248,19 @@
       "crisis_score": 2,
       "source": "Barron's",
       "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5",
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "af568693c985509b",
+      "title": "ネオクラウドとは AI投資の新たな担い手、資金繰り警戒は続く",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NUXNzYXJmcl94dWNJNVotTURNVi1iY2NLZHc1TVA0OXVfcUcxV0U4eU5Dcm56LUFTWVB0ZjFpSWFNbzRvMjNsbmd4d3JLWTZyVXlpVVBzbzA0SWQtbk1GSnVYeERuSW5zdWV5Ng?oc=5",
       "published_at": "2026-12-20T19:00:00.000Z",
       "analysis": "rule"
     },
@@ -8556,71 +8699,6 @@
       "source": "OpenAI News",
       "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "published_at": "2026-12-14T00:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "8f5741f38e620522",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "company": "Apple",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "published_at": "2026-12-13T21:51:05.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "55df083fbe28bf70",
-      "title": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031.",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYU1JMFktU1FmSEFxdXphMThNREtSUExDdG85QnMybUluM1NtOUpRLUg0LTR0NlI5SElrMXkyV1F2ZEZMR3U0LS1hcVBFWER4N3JBQzZDRWVTUUhxUkdmZUpIWGZobFlHZWVSNlBod2lUSlJrUWdCX0Vzc0U4eGJNMURWQVBLdDB3NGtV?oc=5",
-      "published_at": "2026-12-13T21:24:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d248f2f8eeebfbcb",
-      "title": "金融庁、「AI統括検査官」を全面導入へ 不正発見へ人手頼みを見直し",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "日本経済新聞",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UjhPZ0hpeXRWZ3RHdGc2OXpabzlRWlQ2SW8yTWRLQ2s2Tkl1OXZXMk9TRi1CcXh5NVdxYXZxdVdTVk5FcW1yN19wNzFBZDVJaVpua2lxalE4a2FTTWYzRERITVYyMG9oTGJFTQ?oc=5",
-      "published_at": "2026-12-13T20:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "602f3ea3b04b6803",
-      "title": "Claude users’ biggest request is AI safety",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published_at": "2026-12-13T19:33:17.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "089690ee4d9556c8",
-      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Decoder",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5",
-      "published_at": "2026-12-13T19:15:52.000Z",
       "analysis": "rule"
     }
   ]
