@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:16:50.985Z",
+  "updated_at": "2026-12-23T06:59:10.182Z",
   "fixtures": false,
   "alerts": [],
   "instruments": [
@@ -9,13 +9,13 @@
       "unit": "円",
       "decimals": 0,
       "kind": "index",
-      "value": 60739.7,
+      "value": 60196.6,
       "as_of": "2026-12-23",
-      "change": -273.94,
-      "change_pct": -0.45,
+      "change": -816.97,
+      "change_pct": -1.34,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-23T00:16:50.985Z",
+      "updated_at": "2026-12-23T06:59:10.182Z",
       "stale": false,
       "history": [
         {
@@ -536,7 +536,7 @@
         },
         {
           "d": "2026-12-23",
-          "c": 60739.66015625
+          "c": 60196.62890625
         }
       ]
     },
@@ -562,13 +562,13 @@
       "unit": "円",
       "decimals": 2,
       "kind": "fx",
-      "value": 161.518,
+      "value": 161.642,
       "as_of": "2026-12-23",
-      "change": -0.174,
-      "change_pct": -0.11,
+      "change": -0.05,
+      "change_pct": -0.03,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-23T00:16:50.985Z",
+      "updated_at": "2026-12-23T06:59:10.182Z",
       "stale": false,
       "history": [
         {
@@ -1089,7 +1089,7 @@
         },
         {
           "d": "2026-12-23",
-          "c": 161.51800537109375
+          "c": 161.64199829101562
         }
       ]
     },
@@ -1106,7 +1106,7 @@
       "change_bp": 4,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-23T00:16:50.985Z",
+      "updated_at": "2026-12-23T06:59:10.182Z",
       "stale": false,
       "history": [
         {
@@ -1637,14 +1637,14 @@
       "unit": "%",
       "decimals": 3,
       "kind": "yield",
-      "value": 2.744,
-      "as_of": "2026-12-21",
-      "change": 0.011,
-      "change_pct": 0.4,
-      "change_bp": 1.1,
+      "value": 2.754,
+      "as_of": "2026-12-22",
+      "change": 0.01,
+      "change_pct": 0.36,
+      "change_bp": 1,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-23T00:16:50.985Z",
+      "updated_at": "2026-12-23T06:59:10.182Z",
       "stale": false,
       "history": [
         {
@@ -1866,6 +1866,10 @@
         {
           "d": "2026-12-21",
           "c": 2.744
+        },
+        {
+          "d": "2026-12-22",
+          "c": 2.754
         }
       ]
     },
@@ -1875,19 +1879,15 @@
       "unit": "ドル/バレル",
       "decimals": 2,
       "kind": "commodity",
-      "value": 84.29,
-      "as_of": "2026-12-22",
-      "change": 2.35,
-      "change_pct": 2.87,
+      "value": 83.52,
+      "as_of": "2026-12-23",
+      "change": -0.82,
+      "change_pct": -0.97,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-23T00:16:50.985Z",
+      "updated_at": "2026-12-23T06:59:10.182Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-21",
-          "c": 86.83000183105469
-        },
         {
           "d": "2026-07-22",
           "c": 92.19000244140625
@@ -2402,7 +2402,11 @@
         },
         {
           "d": "2026-12-22",
-          "c": 84.29000091552734
+          "c": 84.33999633789062
+        },
+        {
+          "d": "2026-12-23",
+          "c": 83.5199966430664
         }
       ]
     },
@@ -2412,19 +2416,15 @@
       "unit": "ドル/oz",
       "decimals": 1,
       "kind": "commodity",
-      "value": 3618.3,
-      "as_of": "2026-12-22",
-      "change": -17.6,
-      "change_pct": -0.48,
+      "value": 3607.4,
+      "as_of": "2026-12-23",
+      "change": 0.1,
+      "change_pct": 0,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-23T00:16:50.985Z",
+      "updated_at": "2026-12-23T06:59:10.182Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-21",
-          "c": 4151.89990234375
-        },
         {
           "d": "2026-07-22",
           "c": 4050.199951171875
@@ -2939,7 +2939,11 @@
         },
         {
           "d": "2026-12-22",
-          "c": 3618.300048828125
+          "c": 3607.300048828125
+        },
+        {
+          "d": "2026-12-23",
+          "c": 3607.39990234375
         }
       ]
     }
