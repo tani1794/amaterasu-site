@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:18:50.616Z",
+  "updated_at": "2026-12-25T10:06:20.022Z",
   "fixtures": false,
   "alerts": [],
   "instruments": [
@@ -9,13 +9,13 @@
       "unit": "円",
       "decimals": 0,
       "kind": "index",
-      "value": 60384.6,
+      "value": 60245,
       "as_of": "2026-12-25",
-      "change": -230.77,
-      "change_pct": -0.38,
+      "change": -370.35,
+      "change_pct": -0.61,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-25T02:18:50.616Z",
+      "updated_at": "2026-12-25T10:06:20.022Z",
       "stale": false,
       "history": [
         {
@@ -536,7 +536,7 @@
         },
         {
           "d": "2026-12-25",
-          "c": 60384.62109375
+          "c": 60245.0390625
         }
       ]
     },
@@ -562,13 +562,13 @@
       "unit": "円",
       "decimals": 2,
       "kind": "fx",
-      "value": 161.913,
+      "value": 161.8,
       "as_of": "2026-12-25",
-      "change": 0.104,
-      "change_pct": 0.06,
+      "change": -0.009,
+      "change_pct": -0.01,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-25T02:18:50.616Z",
+      "updated_at": "2026-12-25T10:06:20.022Z",
       "stale": false,
       "history": [
         {
@@ -1089,7 +1089,7 @@
         },
         {
           "d": "2026-12-25",
-          "c": 161.91299438476562
+          "c": 161.8000030517578
         }
       ]
     },
@@ -1106,7 +1106,7 @@
       "change_bp": 0,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-25T02:18:50.616Z",
+      "updated_at": "2026-12-25T10:06:20.022Z",
       "stale": false,
       "history": [
         {
@@ -1644,7 +1644,7 @@
       "change_bp": 0,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-25T02:18:50.616Z",
+      "updated_at": "2026-12-25T10:06:20.022Z",
       "stale": false,
       "history": [
         {
@@ -1893,7 +1893,7 @@
       "change_pct": -0.44,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-25T02:18:50.616Z",
+      "updated_at": "2026-12-25T10:06:20.022Z",
       "stale": false,
       "history": [
         {
@@ -2430,7 +2430,7 @@
       "change_pct": 0.78,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-25T02:18:50.616Z",
+      "updated_at": "2026-12-25T10:06:20.022Z",
       "stale": false,
       "history": [
         {
