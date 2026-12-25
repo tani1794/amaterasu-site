@@ -1,6 +1,6 @@
 {
   "news": {
-    "updated_at": "2026-12-25T10:06:18.811Z",
+    "updated_at": "2026-12-25T17:34:08.030Z",
     "fixtures": false,
     "feeds": [
       {
@@ -8,126 +8,124 @@
         "name": "NHK 国際",
         "ok": true,
         "count": 40,
-        "ms": 482
+        "ms": 400
       },
       {
         "id": "nhk-politics",
         "name": "NHK 政治",
         "ok": true,
         "count": 40,
-        "ms": 604
+        "ms": 350
       },
       {
         "id": "nhk-economy",
         "name": "NHK 経済",
         "ok": true,
         "count": 40,
-        "ms": 480
+        "ms": 315
       },
       {
         "id": "nhk-main",
         "name": "NHK 主要",
         "ok": true,
         "count": 7,
-        "ms": 461
+        "ms": 306
       },
       {
         "id": "bbc-world",
         "name": "BBC World",
         "ok": true,
-        "count": 26,
-        "ms": 484
+        "count": 28,
+        "ms": 370
       },
       {
         "id": "bbc-business",
         "name": "BBC Business",
         "ok": true,
         "count": 40,
-        "ms": 587
+        "ms": 452
       },
       {
         "id": "aljazeera",
         "name": "Al Jazeera",
         "ok": true,
         "count": 25,
-        "ms": 577
+        "ms": 373
       },
       {
         "id": "guardian-world",
         "name": "The Guardian World",
         "ok": true,
         "count": 40,
-        "ms": 567
+        "ms": 365
       },
       {
         "id": "reuters",
         "name": "Reuters",
-        "ok": false,
-        "count": 0,
-        "ms": 763,
-        "error": "HTTP 429"
+        "ok": true,
+        "count": 40,
+        "ms": 662
       },
       {
         "id": "ap",
         "name": "AP",
         "ok": true,
         "count": 40,
-        "ms": 956
+        "ms": 638
       },
       {
         "id": "nikkei",
         "name": "日本経済新聞",
         "ok": true,
         "count": 40,
-        "ms": 932
+        "ms": 651
       },
       {
         "id": "jp-politics",
         "name": "日本政治（Google News）",
         "ok": true,
         "count": 40,
-        "ms": 926
+        "ms": 630
       },
       {
         "id": "techcrunch-ai",
         "name": "TechCrunch AI",
         "ok": true,
         "count": 20,
-        "ms": 600
+        "ms": 333
       },
       {
         "id": "verge-ai",
         "name": "The Verge AI",
         "ok": true,
         "count": 10,
-        "ms": 605
+        "ms": 346
       },
       {
         "id": "openai-news",
         "name": "OpenAI News",
         "ok": true,
         "count": 40,
-        "ms": 689
+        "ms": 413
       },
       {
         "id": "google-ai",
         "name": "Google AI Blog",
         "ok": true,
         "count": 20,
-        "ms": 783
+        "ms": 590
       },
       {
         "id": "ai-companies",
         "name": "AI企業ニュース（Google News）",
-        "ok": false,
+        "ok": true,
         "count": 0,
-        "ms": 1094,
-        "error": "HTTP 429"
+        "ms": 4321
       }
     ]
   },
   "markets": {
-    "updated_at": "2026-12-25T10:06:20.022Z",
+    "updated_at": "2026-12-25T17:34:12.500Z",
     "fixtures": false,
     "instruments": [
       {
@@ -135,7 +133,7 @@
         "ok": true,
         "source": "yahoo",
         "errors": [
-          "stooq(^nkx): HTTP 403"
+          "stooq(^nkx): fetch failed"
         ]
       },
       {
@@ -143,7 +141,7 @@
         "ok": false,
         "source": null,
         "errors": [
-          "stooq(^tpx): HTTP 403",
+          "stooq(^tpx): fetch failed",
           "yahoo(^TOPX): HTTP 404"
         ]
       },
@@ -152,7 +150,7 @@
         "ok": true,
         "source": "yahoo",
         "errors": [
-          "stooq(usdjpy): HTTP 403"
+          "stooq(usdjpy): fetch failed"
         ]
       },
       {
@@ -160,7 +158,7 @@
         "ok": true,
         "source": "fred",
         "errors": [
-          "stooq(10usy.b): HTTP 403"
+          "stooq(10usy.b): fetch failed"
         ]
       },
       {
@@ -168,7 +166,7 @@
         "ok": true,
         "source": "mof",
         "errors": [
-          "stooq(10jpy.b): HTTP 403"
+          "stooq(10jpy.b): fetch failed"
         ]
       },
       {
@@ -176,7 +174,7 @@
         "ok": true,
         "source": "yahoo",
         "errors": [
-          "stooq(cl.f): HTTP 403"
+          "stooq(cl.f): fetch failed"
         ]
       },
       {
@@ -184,7 +182,7 @@
         "ok": true,
         "source": "yahoo",
         "errors": [
-          "stooq(xauusd): HTTP 403"
+          "stooq(xauusd): fetch failed"
         ]
       }
     ]
