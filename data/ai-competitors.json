@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:55:28.104Z",
+  "updated_at": "2026-12-25T02:18:53.390Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -23,11 +23,11 @@
   ],
   "matrix": {
     "OpenAI": {
-      "新モデル": 53,
+      "新モデル": 55,
       "資金調達": 9,
       "提携": 5,
       "規制": 5,
-      "その他": 119
+      "その他": 117
     },
     "Google": {
       "新モデル": 3,
@@ -37,25 +37,25 @@
       "その他": 10
     },
     "Anthropic": {
-      "新モデル": 21,
+      "新モデル": 20,
       "資金調達": 21,
       "提携": 2,
       "規制": 5,
-      "その他": 154
+      "その他": 153
     },
     "Meta": {
       "新モデル": 0,
       "資金調達": 0,
       "提携": 1,
-      "規制": 3,
+      "規制": 2,
       "その他": 4
     },
     "xAI": {
       "新モデル": 0,
       "資金調達": 0,
       "提携": 0,
-      "規制": 1,
-      "その他": 4
+      "規制": 0,
+      "その他": 3
     },
     "DeepSeek": {
       "新モデル": 1,
@@ -100,14 +100,118 @@
       "その他": 7
     },
     "その他": {
-      "新モデル": 5,
-      "資金調達": 6,
+      "新モデル": 4,
+      "資金調達": 5,
       "提携": 0,
-      "規制": 16,
-      "その他": 105
+      "規制": 15,
+      "その他": 106
     }
   },
   "items": [
+    {
+      "id": "e3f450b9a97e5cc8",
+      "title": "OpenAI’s $90B 2027 Compute Bill Adds IPO Pressure",
+      "company": "OpenAI",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0k3c0NIR2x1ZHVGaDluUXktRnRVRVd0TTBaejlkR3Rxb3ZZTlQ4XzNHdEo4c1JvcTU3dmdFWGV3MTlRRjhlNUtlaDBucHF4NDFpTGo3aGk3WW9YdG10M3NQSmlFYzdKZ3Vsd1d3UDk1bFcxNlowSjRZazhqcUs0cXQyQQ?oc=5",
+      "published_at": "2026-12-25T02:01:32.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "8c8f2d9a99951cfc",
+      "title": "Chinese podcast platform blocks Anthropic's 'aggressive' web crawlers, accusing it of double standards",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "SiliconANGLE",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDZpVC1HTkRNVEdUZDhSMEdRU0gwdXItNlJHQW9LU19QUXpKbU9ac1ozb2FFUzI1cjliNGlfaENrYWMyRFlrUW1JTHBiYzJ2NW00NEFOcnFIYVVvd0tneHVBR0phLVVUNndSbHlMb0x2SV96Y0NqTXN3dVRfX2pFcGxtbUk1SWRFeXZpUjcwekhpYlhrSENvc19hdnh0MllzeG1QRnVnbUtCSzlnQXVwSlRUWnNwWnF2WENCMXo4bWFzS0VtX0RVaVFhZXF6QnVh?oc=5",
+      "published_at": "2026-12-25T01:47:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "eff3fad1015943b6",
+      "title": "OpenAI resuming internal use of AI model that planned wedding",
+      "company": "OpenAI",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Hill",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaTF4OVEzQzk5b0k5WUZhT0dyajY0VHVJUVVCVDBLcmJoNFFvTHVuR1V2SEExb2xEWTI2X29vejlpb3JPaUZ6aXpnR3ZNNDAtMy1MY29RTjRHTTJLT0xVQkloajRKX3B5NXlBLW1aZW1VSVN2QnFSeXJDaFZUZ2fSAYQBQVVfeXFMTzJfeWk1ZDF4UTBhdE9UeFM0bnpwZVIwYmdwUFptVlpzTkNFU2lMUXh0STJfQTdOVl85TlFSTVV4LXJmNEFXdklOM2hMdW1obE1Vb3BYRUR0LXo5U2ZNZUZRZnV3WHE4UGxqandhdGE5NTY5Z2h1R0pCOHZmVGY1b05IZDNh?oc=5",
+      "published_at": "2026-12-24T23:08:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c556a47a1de8ae24",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-24T22:32:42.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "82f5cf93b1d96ff8",
+      "title": "OpenAI says its model helped solve another major math problem",
+      "company": "OpenAI",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Semafor",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHRIb24xWGRKemRSakJfRDBFaTJKQ1BmdzhfT3VBRWdPUE1Sb2llMExKNVNGejhHN2RpMWV1dWFmS2t5T2dUUTU3a0tMU0VyUURLRWg3TnZBXzBUekJUZUx5T2V1YVF1bkNlRkxRSk1JbjNrSUQycXUyeHQzcWdLcHR0WkZLQ2pMOGd0VUktVHNqWFFNNDVyX2hUOENhQ3p3ejdsOGJB?oc=5",
+      "published_at": "2026-12-24T22:26:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "e6cb76011bf54e11",
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5",
+      "published_at": "2026-12-24T22:12:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "377a1903f3694c9c",
+      "title": "OpenAI releases photos, details about its AI group wedding",
+      "company": "OpenAI",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "USA Today",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5KcEJtejVIaExpQ0JLTm9UdzhtelJzVFhGV3pZNzdYN01UU2VSUGtqakd5X1ZIZ3NZYlAtS1htR3AwdmQzQ0pjLXN1U0JrWFNoYzQ3MnNNbG1JQ2ZaWnJ4VzNhNVhzTHFLdHl6cTlWaS00VWdvSHc5NVJtcVVpWnlLbmxlZ0VoeHltdkpPM0tLdw?oc=5",
+      "published_at": "2026-12-24T22:08:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "6574f18b7db3c3fc",
+      "title": "NY株ハイライト サンタの訪れに期待 AIトレードは慎重論根強く",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VMXdJblBoc2ZPdFZyS0FXeTdZbi1nQ1g4eDhfU29jOXhHQlp5LUVIY3J1T0h4V0JDTlBQUHN4MDlvcEhvTFgwcVFoMTVIRHRyLS1kLXZLQTlqY20wdGJaWWJDdG5QQzlObEowSQ?oc=5",
+      "published_at": "2026-12-24T22:03:46.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "35d502827ee98af3",
       "title": "OpenAI's Sam Altman calls for federal agency to regulate AI",
@@ -145,6 +249,19 @@
       "source": "MarketWatch",
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVJoT2x2REFTUXEyZjVhRUVqSmkwdEVvMU05MkFTWXVpbWZmS3RkZ2tTb010UVIxOGRVbzMwTndSa3FpNGxSNlRFNjROX3FESXBuaXRqWHRjTHN4NG5lbWR6d01HcFUyRkdja2tGMEU2R1hxSWJHeUpBNzY4WEJHQVlfS3JOck5xbjg1VDNBUVVQbkxkcHctbXUtTlVnSjJLenFxcDV4MUZCRGFseVhVNWU5UUE5bDB0?oc=5",
       "published_at": "2026-12-24T21:03:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "9ed16b14c0892ee8",
+      "title": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’",
+      "company": "OpenAI",
+      "type": "新モデル",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "New York Post",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFJ6UnAxd0prTVRCSGEzNlllNUEwQ3NNcU52RFY0bWN5Q2hYLUU0cGVocEVKdkVncmpuNTNQXzA3WWVlWDNfWjFLSlNmRzlRZ3FTSHBVbnhySUJrTm5QbFd1aE1Ba29NUEFzbFpYUFhLRWtWamdpX2FFbUZWd2RONk0yMUtIdEZ1UEN5QncxVjhBOEVqOGlkSklzOVFMeHF6ck1uWl82d0Z5d3RaOW1OaS0yNjcxQld1Q2dqQUt4LUJpTHM?oc=5",
+      "published_at": "2026-12-24T21:01:00.000Z",
       "analysis": "rule"
     },
     {
@@ -197,6 +314,19 @@
       "source": "Nautilus | Science Connected",
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5",
       "published_at": "2026-12-24T20:01:36.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "063ca539121fc526",
+      "title": "佐伯耕三内閣広報官 AI時代の情報の価値とは、リアル・双方向型",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HdGpWbmR5cktXbmlpazNFY2xyaEZudU1LWlJ0djFxaDNmcXhFMVdNNXBvREs4QXp1VlpyZmdmQmZiay0yWWsyWEJTSTZURFFOVHpUUVRYMmRsb1BOLWwwLVdXcHpsanN5d3FoTA?oc=5",
+      "published_at": "2026-12-24T20:00:00.000Z",
       "analysis": "rule"
     },
     {
@@ -327,6 +457,19 @@
       "source": "Trefis",
       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0JuWV9paTJvU19WVU4ySEJOSWdNOW94ajhPeTh1TFdJbkgwbWVEdktPOUw0UDF5aFYwdVRGUVZySFVRNDVQeEJoQXR4dVU1a1BwX2dhQWU3MEtSSnFMUG9jZ3F3b0ZpWUxYTGloUVU0R3hXbm5rX25zV2ltVGpXQlRYSXZTcUJtLXNpaW9ST04zSnM5TVJ3TmhUWmNaRlE5cVcxN09KOTlrUXpMUmdKRA?oc=5",
       "published_at": "2026-12-24T17:34:28.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c8a610d5f1a98684",
+      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
+      "published_at": "2026-12-24T17:18:00.000Z",
       "analysis": "rule"
     },
     {
@@ -639,6 +782,19 @@
       "source": "PinkNews",
       "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rUVh1NFFYT3k0bTVmYVlLWlRTNzR5MzhUWGU4X2llWWhCb0tCbXhpcHNEN2JxbHdpQVpZcWlLNUhIamRTQUU4eWhaUlgxUEtuMy1kU2Zjc2JTbHJBeGhjeTBuR1JjcmVFd0h0WS1BY1drQQ?oc=5",
       "published_at": "2026-12-24T10:16:26.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c6b40375abe2aa66",
+      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "NPR",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDFKYXpPakpiVzBDaExpcU8ySkRPTmZVMjB0MEg4RkFWY1UyS3RKT2dkYlU4UkI1Yi1aeHhNSVJMdmtBNnU3WG9OblNoekNkcWtfWXlvSFo0OHFSam5IeFNvRnlGdmcyVC1xS1p1UVNYRFd2M2ZZSmpLZkRqZ3NuZUUyUE1QaHJJempfU3E4UTdlRTJYZXh0N0tEaEQ0UjJfS05raXAtYlNXT0RiRGQ2Y3gzZ2ZlVXdaYlFGclhKMWw?oc=5",
+      "published_at": "2026-12-24T09:47:59.000Z",
       "analysis": "rule"
     },
     {
@@ -7321,253 +7477,6 @@
       "source": "日本経済新聞",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZDNFalVDTm9iZ2JzSWYyUnRhMkpvNzZFYXJHb3c4SDNSeW9DeS1xdTRfb3ZObmhkdzJXVWxFNHZnemZCRnNuMi1MMEp6ZEZEQTBieGlDV2FzSXM4YzM5aXdhQWxXRjNxdnRfZg?oc=5",
       "published_at": "2026-12-18T02:36:06.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "1590725408de311e",
-      "title": "Anthropic’s Claude gets dictation support with Quick Write",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkJMRkVaNm5vdFNsNkpIbUEwcm1faWNEN08zeEdnZS1xYTNRLTBKUkw4N3BMS2NoSk9nTG43M1dxZlFobWpweEE1MDJ6WjVDQklHWHMyTHJ6Q1pOb3dMMm40SWZ5WXZlUkp0cjBxYl81RzhTOUh4V3VhaFBCODZLWVZQX3doUzJLYXplRmNjZWZTRFZiX0VCTTBR?oc=5",
-      "published_at": "2026-12-18T02:18:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "51ece29d8d93b458",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "company": "Meta",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published_at": "2026-12-18T02:01:55.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "1fd9096066a5613b",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "company": "その他",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published_at": "2026-12-18T01:32:25.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "7496165dde4f4fbb",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "company": "その他",
-      "type": "資金調達",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "published_at": "2026-12-18T01:02:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c913e4bdc46644b2",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-      "published_at": "2026-12-18T00:32:48.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "a50d8ec0e63652ee",
-      "title": "OpenAI turned 1 million potentially deceptive election images into cartoons",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 5,
-      "source": "The Washington Post",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
-      "published_at": "2026-12-18T00:31:54.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "bf0310c133b97aa2",
-      "title": "Jim Cramer gives blunt warning about Anthropic stock",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TheStreet",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0tpM1FFUVlibWFrVTJya3Z0RkljZkY4bU9wc1dKRWJsblNUOVROMkhsbGlRQm9xOXctWnFtN1Y2dWw3ODBXYjZfT2RwMmlNX3Ezd2pPZDVOUUFyangzN2ZieEMzZ3V2a2kwT2ZYS0g5RUh3bFNCUTNJLVk3RHpaZHZSb1hVa2JTLXNOU1ZSUUROM2xBWHM1TzIydw?oc=5",
-      "published_at": "2026-12-18T00:17:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d53ef67c051a5a11",
-      "title": "Newsweek files class-action suit against OpenAI over scraping of its journalism",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Washington Post",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU09PYnBneHhZOXJBUFlqTGFFeWtCYVVjcXMzbTVlWDZWZkpsUkhqdGt6QldlU1Q4Z25VZUpZMHhkdUZlTnFjck1zdmgzMFNybGs4ZTVLSHNhNm1YTkQ3M2R2NWNBVHVhWnBlSjByd01XOFNUb0t2UDlUQUV0TzQ1TWRqTmRQQkJtUEpkM1JLdEkzS2c4bG9LenRmcmE1WnJ5RTVKWkVNSlljamc4bExSODZxVmVOaXNVTERpSUdR?oc=5",
-      "published_at": "2026-12-18T00:10:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "e6a158c8c072b059",
-      "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
-      "company": "OpenAI",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDREMi1pOUYxeXZwZHQ4cW9iZU5XYVJnMUJjWGpPWldYUEJsZ3FXbHRMeXpXT3E4SUNOWHlmVWtLWDNRZ2d1NGlxWFdpaGF1RWRrTWJmRmUwRV9ERUhQSUx3VDVDTlQ4TDV0UDJUQUJRTFh0Qnk3WmwxbmwtTWJ0ekxkd3hmU2RQUlZOd1pucEEwSE1TLWVZbEtJcU9TZXM1dF9zOGdtTQ?oc=5",
-      "published_at": "2026-12-18T00:09:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "73dd2a7b8870ab58",
-      "title": "Market beyond your means",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/market-beyond-your-means",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d89c0cd582d77935",
-      "title": "From better models to faster inference with Etched",
-      "company": "OpenAI",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/faster-inference-with-etched",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "82e2ef08ecd121b5",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "d0c14dbf5a76a849",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "company": "OpenAI",
-      "type": "資金調達",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/qodo",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "2ff195514452ab10",
-      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "company": "その他",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-      "published_at": "2026-12-17T23:28:08.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "74e640628f450605",
-      "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-      "company": "Anthropic",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
-      "published_at": "2026-12-17T22:29:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "7557cda0620750f0",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "company": "xAI",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 5,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "published_at": "2026-12-17T22:16:36.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "cde6fe25e5341eed",
-      "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-      "company": "xAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
-      "published_at": "2026-12-17T22:14:09.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "6f5f27ec58519fab",
-      "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
-      "published_at": "2026-12-17T22:05:56.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "cdc41b42f54c7b29",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Verge AI",
-      "source_url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "published_at": "2026-12-17T21:56:23.000Z",
       "analysis": "rule"
     }
   ]
