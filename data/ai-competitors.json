@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:40:15.528Z",
+  "updated_at": "2026-12-26T02:50:41.498Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -23,11 +23,11 @@
   ],
   "matrix": {
     "OpenAI": {
-      "新モデル": 54,
+      "新モデル": 51,
       "資金調達": 10,
       "提携": 4,
       "規制": 4,
-      "その他": 103
+      "その他": 104
     },
     "Google": {
       "新モデル": 1,
@@ -41,14 +41,14 @@
       "資金調達": 13,
       "提携": 1,
       "規制": 3,
-      "その他": 134
+      "その他": 130
     },
     "Meta": {
       "新モデル": 0,
       "資金調達": 0,
       "提携": 1,
       "規制": 2,
-      "その他": 4
+      "その他": 3
     },
     "xAI": {
       "新モデル": 0,
@@ -101,13 +101,91 @@
     },
     "その他": {
       "新モデル": 4,
-      "資金調達": 6,
+      "資金調達": 5,
       "提携": 1,
-      "規制": 15,
-      "その他": 104
+      "規制": 16,
+      "その他": 106
     }
   },
   "items": [
+    {
+      "id": "f432ad5543daba6d",
+      "title": "Hyperliquid's new OpenAI perpetual prices the company near $1.6 trillion",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Startup Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEhEZFMxb19yYzI5RmU4UUowSjlhdE9VYU5nR2pJTHoxejZ6M1l0aDJaZzBKNWl4RWxtWkNMb0tHbzQ1QUk1VkNIUE43YkU1cXl6RnlaNGxhaFNBUW9lb2x5dTBkSGZFdllhZ3h6cU5KSDJGejRka2dzcmFYVmJ4UzRsQ1pQQThrOVBOTGhrLXJJaElEVjNidk1zSlNIUQ?oc=5",
+      "published_at": "2026-12-26T02:08:44.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "75ea160734defbd7",
+      "title": "Anthropic Files Patents on 8 of 270 Claude Biology Ideas",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVC0zR0dzclJTaVBrU1RNdnppbWVGeDU2MzhEUVZDck82UUJJWFVZTHcyVHRfbXdndURvSmZlQlhNSWZFQ3piTHRLTWZfZ1E0X20zWGE4NDh4U0NNWXZNRUdnUktITEZiNFB4M25WdzJKbHpaVGFTb0xKUHFEUVBKRGRxRmo4alZnLXpaVWRaXzBfY0Jka3pEQjV3?oc=5",
+      "published_at": "2026-12-26T01:03:39.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "cad7b98529b5dd06",
+      "title": "AI Disaster Deadlines",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "published_at": "2026-12-25T23:31:32.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "ee245ad4f27ee418",
+      "title": "Anthropic, Meta book hunt for AI sparks fears over access to knowledge",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Türkiye Today",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFlPZEo2UDdBd0E2SFNLbVdCamR2bWhxQlF0UXlMR0RiczY3R2lOcnZpSGo4X3V4X0pGR0tDV0hnTlZNd3dEV0Q3MDlQQ0kxTlB4aU41bVJWVDZ0VXZEMGlSQV9lR2pMd0s5MUdaM0I4UGFYeWJnSUlPWUNKYThCZE1icUVZenRncktOQmltUFBkXzNJMTZScWRJRXZkc1Q0RkpkNTJ6MUJmNEFNclJFQk95dnp1RnM?oc=5",
+      "published_at": "2026-12-25T23:26:04.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "a8120882957d1798",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "company": "その他",
+      "type": "規制",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 5,
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published_at": "2026-12-25T23:25:29.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "c7a62042621a771c",
+      "title": "'Artificial' makes the OpenAI origin story into a thriller",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "NPR",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+      "published_at": "2026-12-25T23:11:35.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "1796e4ad86c8ed19",
       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
@@ -157,6 +235,19 @@
       "crisis_score": 2,
       "source": "東京新聞",
       "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80aVMwV3dKYkM4eTdmWXFnRnZ4WWpmZ3ZZeEpZOHFMNl9HdEtidGx5YVFYTzF6cnhaYmRFMzZzZUgydVByYi1JMnlOVXhjM1psYkFv?oc=5",
+      "published_at": "2026-12-25T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "6aa513d1bfa8b0ac",
+      "title": "慶応大学・栗原聡教授「人間の残酷さ学んだAI、完全な制御は不可能」",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OV2RhU3lVLW5HMnZOa3E4czMxRWZrYmV6c1pHZmYwWm9FeFp3N2YxRlBobEFUOVZuTURneUZraHF2eHJUR2U5V0V1OGxFMl9wT2E0NFFVTFpHNDg5Vk9HNU94dWhaV3ZuaVUySg?oc=5",
       "published_at": "2026-12-25T20:00:00.000Z",
       "analysis": "rule"
     },
@@ -6632,162 +6723,6 @@
       "source": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
       "published_at": "2026-12-19T03:28:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "5df5fe07ec137a8b",
-      "title": "OpenAI and Anthropic launch keyboard-less AI tools, intensifying tech race",
-      "company": "OpenAI",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Fox Business",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLMDJzMHlyRi1wb2RGTjFOTFg2V0FjODVUbFVROG5udkpsLVc1ejBIS0hRLUx5TTZiSDk4cFFsRjV1TTlsWFFVWDN0UVhBLXloMFN1dGQtcEVDSGs?oc=5",
-      "published_at": "2026-12-19T02:16:53.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "cba30147ea228ae2",
-      "title": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Newsweek",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
-      "published_at": "2026-12-19T01:54:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "74e5f65b4bef8b5f",
-      "title": "Expanding our safeguards on AI research",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Anthropic",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "published_at": "2026-12-19T01:45:19.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "00fc818eb914f74d",
-      "title": "AI safety activist ends hunger strike outside Anthropic after 25 days",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Mission Local",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkxlQ3NhU3RsbUdKU1paejE1aWRkY3pXbU5JdlQxbVUzMzZBSEpLZzlwNmVadnF4QXRPTmZFal9QOTd3anF4d3FGaEI2SW5xcG5pdm5naEhWTzR3c0RoU3JSUy1iNDBZbXJMSW5WWm5UYW53RFJkT1JTVjlMQ2FjX095bnA5R0dGQm81ag?oc=5",
-      "published_at": "2026-12-19T01:28:16.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "65c52a6a031833da",
-      "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay.",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2pheVIwUXpURm1DakhDaFQwN2FZczFMWTloSTdKa3hyTFlybklWNEpqekF1LTcxaU9IWlhOVk5MNEJ1VlItdkczbkM2NXBhZmdURzhEeFM2ejl1Y2l1OFRiVVZlSzNuZm5Xa2xXZjlUMFlXZlRpcG85dG4tTDZQVTZPWnVjdEE1Z0pVcEZJeTZOYlJCUU52M0RGZ0JhY1dsMkVlaERveVBMbXRq?oc=5",
-      "published_at": "2026-12-19T00:32:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "8500bb8d6dbe13eb",
-      "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
-      "company": "OpenAI",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
-      "published_at": "2026-12-19T00:17:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ff896f4a8a362489",
-      "title": "Meta's AI ambitions circle back to advertising",
-      "company": "Meta",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Axios",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
-      "published_at": "2026-12-19T00:04:25.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "2cdcfbd5f187b6d6",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "company": "その他",
-      "type": "資金調達",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published_at": "2026-12-18T23:43:27.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c6b0ca7fa98e2e22",
-      "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Business Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3c1a2poMVZhLWNDLTROOHpwcm02WmIyOGJoTUh2RTh4Tng4R1ZMMzJLNUh3V0hHbDZQMFFEd1ZmZG9JbEp0ek9GUXZzOFZEQlVmZTkwSFRDLXhXV0ttQWt1Ty04akx3dmxoY3g3NFdkN0M2N1kwLTJ1UENOY3B2ei1R?oc=5",
-      "published_at": "2026-12-18T23:39:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ed271da5da488a68",
-      "title": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0cxQnQwTnowQ0c5QVBBTnY3SUoyUnMwQWVaakx4VnZtbU1XZ0JaVnNTdVVVRmJCSWVaZENrQ0hZRE1iRzY5NncwUFE2QUpHQWZ6RUxwZXJvcmZpT3FyMDZ2ajdfQ1kxVk1iR0lFRmFPeHdmd2hYOGhMRmFmZk1JWUNHTHFCYWJqd3BCamlJMGkwSWEzSnRLMHAteUJRNnp5RU5PZzFIbTd0YktVRnVZMERCZERkN2Vtb1d4NWVpeUFTMUZMOTFicnN3MnRTa3Q2VjEwTA?oc=5",
-      "published_at": "2026-12-18T23:17:02.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "2fe628f83eba969f",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "company": "OpenAI",
-      "type": "新モデル",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published_at": "2026-12-18T23:04:08.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "52c2f6f1d8aef1b4",
-      "title": "Anthropic Previews Rattle, a Language Built for Proofs",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Defiant",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5",
-      "published_at": "2026-12-18T22:51:53.000Z",
       "analysis": "rule"
     }
   ]
