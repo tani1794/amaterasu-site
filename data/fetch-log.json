@@ -1,6 +1,6 @@
 {
   "news": {
-    "updated_at": "2026-12-27T19:32:11.549Z",
+    "updated_at": "2026-12-27T23:38:08.860Z",
     "fixtures": false,
     "feeds": [
       {
@@ -8,124 +8,124 @@
         "name": "NHK 国際",
         "ok": true,
         "count": 40,
-        "ms": 647
+        "ms": 254
       },
       {
         "id": "nhk-politics",
         "name": "NHK 政治",
         "ok": true,
         "count": 40,
-        "ms": 581
+        "ms": 107
       },
       {
         "id": "nhk-economy",
         "name": "NHK 経済",
         "ok": true,
         "count": 40,
-        "ms": 515
+        "ms": 131
       },
       {
         "id": "nhk-main",
         "name": "NHK 主要",
         "ok": true,
         "count": 7,
-        "ms": 467
+        "ms": 76
       },
       {
         "id": "bbc-world",
         "name": "BBC World",
         "ok": true,
         "count": 24,
-        "ms": 591
+        "ms": 84
       },
       {
         "id": "bbc-business",
         "name": "BBC Business",
         "ok": true,
         "count": 40,
-        "ms": 604
+        "ms": 155
       },
       {
         "id": "aljazeera",
         "name": "Al Jazeera",
         "ok": true,
         "count": 25,
-        "ms": 620
+        "ms": 140
       },
       {
         "id": "guardian-world",
         "name": "The Guardian World",
         "ok": true,
         "count": 40,
-        "ms": 690
+        "ms": 203
       },
       {
         "id": "reuters",
         "name": "Reuters",
         "ok": true,
         "count": 40,
-        "ms": 646
+        "ms": 470
       },
       {
         "id": "ap",
         "name": "AP",
         "ok": true,
         "count": 40,
-        "ms": 660
+        "ms": 186
       },
       {
         "id": "nikkei",
         "name": "日本経済新聞",
         "ok": true,
         "count": 40,
-        "ms": 884
+        "ms": 475
       },
       {
         "id": "jp-politics",
         "name": "日本政治（Google News）",
         "ok": true,
         "count": 40,
-        "ms": 858
+        "ms": 433
       },
       {
         "id": "techcrunch-ai",
         "name": "TechCrunch AI",
         "ok": true,
         "count": 20,
-        "ms": 617
+        "ms": 154
       },
       {
         "id": "verge-ai",
         "name": "The Verge AI",
         "ok": true,
         "count": 10,
-        "ms": 619
+        "ms": 170
       },
       {
         "id": "openai-news",
         "name": "OpenAI News",
         "ok": true,
         "count": 40,
-        "ms": 766
+        "ms": 255
       },
       {
         "id": "google-ai",
         "name": "Google AI Blog",
         "ok": true,
         "count": 20,
-        "ms": 830
+        "ms": 332
       },
       {
         "id": "ai-companies",
         "name": "AI企業ニュース（Google News）",
         "ok": true,
         "count": 40,
-        "ms": 1102
+        "ms": 563
       }
     ]
   },
   "markets": {
-    "updated_at": "2026-12-27T19:32:12.918Z",
+    "updated_at": "2026-12-27T23:38:09.583Z",
     "fixtures": false,
     "instruments": [
       {
