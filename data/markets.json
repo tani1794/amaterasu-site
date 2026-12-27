@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:29:37.925Z",
+  "updated_at": "2026-12-27T06:57:38.899Z",
   "fixtures": false,
   "alerts": [],
   "instruments": [
@@ -15,7 +15,7 @@
       "change_pct": -0.61,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-27T00:29:37.925Z",
+      "updated_at": "2026-12-27T06:57:38.899Z",
       "stale": false,
       "history": [
         {
@@ -568,7 +568,7 @@
       "change_pct": -0.01,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-27T00:29:37.925Z",
+      "updated_at": "2026-12-27T06:57:38.899Z",
       "stale": false,
       "history": [
         {
@@ -1106,7 +1106,7 @@
       "change_bp": 0,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-27T00:29:37.925Z",
+      "updated_at": "2026-12-27T06:57:38.899Z",
       "stale": false,
       "history": [
         {
@@ -1644,7 +1644,7 @@
       "change_bp": 0,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-27T00:29:37.925Z",
+      "updated_at": "2026-12-27T06:57:38.899Z",
       "stale": false,
       "history": [
         {
@@ -1887,13 +1887,13 @@
       "unit": "ドル/バレル",
       "decimals": 2,
       "kind": "commodity",
-      "value": 80.93,
+      "value": 80.63,
       "as_of": "2026-12-24",
-      "change": -0.36,
-      "change_pct": -0.44,
+      "change": -0.66,
+      "change_pct": -0.81,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-27T00:29:37.925Z",
+      "updated_at": "2026-12-27T06:57:38.899Z",
       "stale": false,
       "history": [
         {
@@ -2414,7 +2414,7 @@
         },
         {
           "d": "2026-12-24",
-          "c": 80.93000030517578
+          "c": 80.62999725341797
         }
       ]
     },
@@ -2424,13 +2424,13 @@
       "unit": "ドル/oz",
       "decimals": 1,
       "kind": "commodity",
-      "value": 3646.7,
+      "value": 3651.5,
       "as_of": "2026-12-24",
-      "change": 28.1,
-      "change_pct": 0.78,
+      "change": 32.9,
+      "change_pct": 0.91,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-27T00:29:37.925Z",
+      "updated_at": "2026-12-27T06:57:38.899Z",
       "stale": false,
       "history": [
         {
@@ -2951,7 +2951,7 @@
         },
         {
           "d": "2026-12-24",
-          "c": 3646.699951171875
+          "c": 3651.5
         }
       ]
     }
