@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:53:24.158Z",
+  "updated_at": "2026-12-29T07:59:35.121Z",
   "fixtures": false,
   "alerts": [],
   "instruments": [
@@ -9,13 +9,13 @@
       "unit": "円",
       "decimals": 0,
       "kind": "index",
-      "value": 60515.6,
+      "value": 60755.8,
       "as_of": "2026-12-29",
-      "change": 598.58,
-      "change_pct": 1,
+      "change": 808.54,
+      "change_pct": 1.35,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/%5EN225",
-      "updated_at": "2026-12-29T00:53:24.158Z",
+      "updated_at": "2026-12-29T07:59:35.121Z",
       "stale": false,
       "history": [
         {
@@ -532,11 +532,11 @@
         },
         {
           "d": "2026-12-28",
-          "c": 59917.05078125
+          "c": 59947.26953125
         },
         {
           "d": "2026-12-29",
-          "c": 60515.62890625
+          "c": 60755.80859375
         }
       ]
     },
@@ -562,13 +562,13 @@
       "unit": "円",
       "decimals": 2,
       "kind": "fx",
-      "value": 162.626,
+      "value": 162.687,
       "as_of": "2026-12-29",
-      "change": 0.719,
-      "change_pct": 0.44,
+      "change": 0.78,
+      "change_pct": 0.48,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "updated_at": "2026-12-29T00:53:24.158Z",
+      "updated_at": "2026-12-29T07:59:35.121Z",
       "stale": false,
       "history": [
         {
@@ -1089,7 +1089,7 @@
         },
         {
           "d": "2026-12-29",
-          "c": 162.62600708007812
+          "c": 162.68699645996094
         }
       ]
     },
@@ -1106,7 +1106,7 @@
       "change_bp": 1,
       "source": "fred",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "updated_at": "2026-12-29T00:53:24.158Z",
+      "updated_at": "2026-12-29T07:59:35.121Z",
       "stale": false,
       "history": [
         {
@@ -1644,7 +1644,7 @@
       "change_bp": -0.9,
       "source": "mof",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/",
-      "updated_at": "2026-12-29T00:53:24.158Z",
+      "updated_at": "2026-12-29T07:59:35.121Z",
       "stale": false,
       "history": [
         {
@@ -1891,19 +1891,15 @@
       "unit": "ドル/バレル",
       "decimals": 2,
       "kind": "commodity",
-      "value": 80.08,
-      "as_of": "2026-12-28",
-      "change": -0.36,
-      "change_pct": -0.45,
+      "value": 80.31,
+      "as_of": "2026-12-29",
+      "change": 0.42,
+      "change_pct": 0.53,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-      "updated_at": "2026-12-29T00:53:24.158Z",
+      "updated_at": "2026-12-29T07:59:35.121Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-26",
-          "c": 82.61000061035156
-        },
         {
           "d": "2026-07-27",
           "c": 79.26000213623047
@@ -2418,7 +2414,11 @@
         },
         {
           "d": "2026-12-28",
-          "c": 80.08000183105469
+          "c": 79.88999938964844
+        },
+        {
+          "d": "2026-12-29",
+          "c": 80.30999755859375
         }
       ]
     },
@@ -2428,19 +2428,15 @@
       "unit": "ドル/oz",
       "decimals": 1,
       "kind": "commodity",
-      "value": 3615.4,
-      "as_of": "2026-12-28",
-      "change": -28.1,
-      "change_pct": -0.77,
+      "value": 3629,
+      "as_of": "2026-12-29",
+      "change": 25.9,
+      "change_pct": 0.72,
       "source": "yahoo",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "2026-12-29T00:53:24.158Z",
+      "updated_at": "2026-12-29T07:59:35.121Z",
       "stale": false,
       "history": [
-        {
-          "d": "2026-07-26",
-          "c": 4077
-        },
         {
           "d": "2026-07-27",
           "c": 4038.699951171875
@@ -2955,7 +2951,11 @@
         },
         {
           "d": "2026-12-28",
-          "c": 3615.39990234375
+          "c": 3603.10009765625
+        },
+        {
+          "d": "2026-12-29",
+          "c": 3629
         }
       ]
     }
