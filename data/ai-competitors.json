@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:53:15.197Z",
+  "updated_at": "2027-01-02T08:57:04.267Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -24,10 +24,10 @@
   "matrix": {
     "OpenAI": {
       "新モデル": 7,
-      "資金調達": 19,
-      "提携": 6,
+      "資金調達": 20,
+      "提携": 4,
       "規制": 12,
-      "その他": 106
+      "その他": 105
     },
     "Google": {
       "新モデル": 7,
@@ -38,9 +38,9 @@
     },
     "Anthropic": {
       "新モデル": 17,
-      "資金調達": 28,
+      "資金調達": 29,
       "提携": 6,
-      "規制": 6,
+      "規制": 7,
       "その他": 195
     },
     "Meta": {
@@ -103,11 +103,89 @@
       "新モデル": 2,
       "資金調達": 9,
       "提携": 1,
-      "規制": 21,
-      "その他": 78
+      "規制": 20,
+      "その他": 76
     }
   },
   "items": [
+    {
+      "id": "0f2d9deeb5731826",
+      "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+      "company": "Anthropic",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEJIaVMzaGtWVDA4Y3dwbzc0RjhNbWdBZEp2dFE4ODdrU3FCQi1YTVFUekdROF9UMXgxSmI0QXgwb3ZMVkItZUE0b0g1eUkwN09OSDFBTmZXMU1BU0diOWRtemNZNjlzR051dENiZ1JyZ1JES3E0eUJ5bDFsd0pLbUZFM2o5aFlURGF5OEozZlU4VzZzWFRkWHAwX3VzM2w3NmVBRnp3?oc=5",
+      "published_at": "2027-01-02T08:45:02.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "0927124e8982d24c",
+      "title": "Key facts: Anthropic registers under NY law; test collection limited; audits follow sharing",
+      "company": "Anthropic",
+      "type": "規制",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "TradingView",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcGZDcDd4SWE1bjBvczcyaHBmTlo2d1N6bHVDeEV0SUZZZ1RjZUNqelZueXZ1bmlzejBsVGd5YUFfQXVaMmwzNUMzTkZORUg0MUNEVkoxb0tKbHRJa2Nna1hPWVFDYnJraTdxc1J6aGNrQTdEQWtjR0VxaVZseTBLSkJrZjhEcWZadm5ySGhZc3dwZW5PamZTZDhiblVqVmVSU0tLaFN0NURIMHZXcGwyWTJyUkFJME9JY1NFb0ZtUEFaXzl2U2o3cDd3S3JKYnRTWWZ2QXY0b0kxRUZhUnAwc3ZBdVU?oc=5",
+      "published_at": "2027-01-02T08:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "1a801083d523c009",
+      "title": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Escudo Digital",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5",
+      "published_at": "2027-01-02T05:05:01.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "6a2cca9d9d38ec69",
+      "title": "OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data: 'We Thought About...'",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFY4WGFwTExBSmRKaDZmZncxMTgycUp3VGV4WVJYNzZzNGFSYVhIWEN2aXFDQzdsNHpyOE9vcjJlQ2c5dWtaRk01dWtfVkxxeGxmUmZlZ3Z4TGlYMEQzYzlsS2x5cEF0Mm9wdGgtR0pyUjR3enZWU29oZDlpdWxtTjA1SFdFUGEtRWt1OFFfX1Vqdw?oc=5",
+      "published_at": "2027-01-02T04:30:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "15b171d280248d9e",
+      "title": "Anthropic Foils Hacks as $100K Starlink Bug Pays Out",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFcteDBCMDBJQVhzak03c2ptRlk4U3I4dWVNWFBJR2tnel9LM1kxc2FVbnB4c19URGtCQ0pOWmFMS2dqcHZERHlLX2VGWlc5VHNDZ19udVdwT3VHaG5QU2xUSXB1VUpEdjNxNVQyVTlxdzRYWW9jeG9TUDdaV2lHWDFGcWYzWjBPRy14T1VyZ0RKbjA?oc=5",
+      "published_at": "2027-01-02T03:58:46.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "f540f0c568a18768",
+      "title": "OpenAI releases AI agent wedding photos and investigation findings",
+      "company": "OpenAI",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Mashable",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "published_at": "2027-01-02T01:27:06.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "9f8c19d2957c17c9",
       "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry",
@@ -639,6 +717,19 @@
       "source": "CNBC",
       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
       "published_at": "2027-01-01T11:00:01.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "8c43c0688d2d03a0",
+      "title": "OpenAI posts 55 AI-written maths papers, one on a Hawking bet",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Next Web",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHVWR2JoRnNPblJReDBKdTdoZE9OWDJBM2xaVXhpRDZzdFFiX3lpQllWTnBzUGdlcUZtazlDdnE1QlBVTEVkTWJsb21FTDlxWTFKTXJZd2tzWnhhSmNUWnR2X1FsZlpDVXVjT2doNkFZYjREZmFMeUVDZkNHZE9BRUpMel9HSzQxWEhad3VUUUdTeHN6WnhCSVhoUQ?oc=5",
+      "published_at": "2027-01-01T10:47:47.000Z",
       "analysis": "rule"
     },
     {
@@ -7607,136 +7698,6 @@
       "source": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
       "published_at": "2026-12-26T09:19:01.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "6795f32abb823211",
-      "title": "Western public opinion towards AI defined by distrust, survey finds",
-      "company": "その他",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 5,
-      "source": "The Guardian World",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "published_at": "2026-12-26T08:08:11.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "9d478bfd7aa46d35",
-      "title": "Key facts: Amazon's up-to-$50-billion OpenAI deal; Meta-OpenAI agent talks; film shelved",
-      "company": "OpenAI",
-      "type": "提携",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 5,
-      "source": "TradingView",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGhmUlc4ZFlLVW4xWUhWNWxwZF94Z2w2V0FlRzVvWURHMHJsMXNQQmhtMWxOUGNxT2k4RVVKU0N0d1FuZy1FdndxbnR3bzhUbnkwS2VPU2dzZGZZTFZSMm1McFU4Ry1NZGhGdmhKNTROMWwxVXpiSmpGMVhEQlFyazY5VV8wN2tmY2FNMEtKUnRfWFU5bTQtbGQ3a3RKS3RRMDZWS3Vlb2JNQ19fbDNqRXFCODlWQ2pGUlFDOUgya2ZnSy1UTlZBc1RjQ3ljUFpodGwyX2x6ZW92M0ZoRVZJ?oc=5",
-      "published_at": "2026-12-26T08:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "4ffc9463bb83d4ab",
-      "title": "Anthropic's Claude Goes From Crypto Threat to Crypto Researcher",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Galaxy",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHVkZzNXaWlMVXhRVlFOZXZSQU83ZS11X1h2RU93OExrbTlGaHdxT2NqZXR1TnB4VjhKV1o1MG5xak1JMzlaVV9HSEdTNUNZSVFqbldYN0xGS3lUR3p4am9USnNSaFo4RTBwNGRJWjJnZ2diMDdMVnlQWGdYX2VnYkJ6ejhkUzFYaDZKcHRaOXhrUDhKOFZIQUl0ZEJSOXJwVHFCOVRRc2VGdFlkQWk1VlF2bzJXaGlnYWRTQ1E1cGFta0k?oc=5",
-      "published_at": "2026-12-26T07:57:30.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "8438d8ad9ce14d25",
-      "title": "OpenAI's Dots are now available on the Apple Watch",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Mashable",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5",
-      "published_at": "2026-12-26T07:07:33.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "74f2bf1dd025c91c",
-      "title": "‘Artificial’ Doesn’t Get Sam Altman",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "The Dispatch",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaHBLanV1UmMxTk1OcGoxRmtMdGxneDVtVmRsUVVvMnF3MWM4OWpCWnl0bE1zZHhFR1A4VDI4UUxQVlRSdWI1bjRhdTBfeEp5WWFpeTA5REhXbUYybzZHWXlUUmJiU1NRamJyRGtkWjBrN05MdFNMbVp4emtjd0xzLWhyVjdhOHVkLWc?oc=5",
-      "published_at": "2026-12-26T06:03:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "2f10ebf78809236f",
-      "title": "In Memoriam: We lost a world without rogue AI",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Morning Brew",
-      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2pFc3NtbnlhdWMyR2xLT21yWmVWUDRWYXktQ1NPaVVVdXM2LXlRVktaTGJYVFJ3VnVJWDJPY0g5N20tMGlOTUUwbTZzUWJUQW9QSFpDaGJLNXJ6NURWdWJpNGs4OWVmX0hsTWFZLXJubjI0NnhST0VUSzRGSU1HVDJHVDFBUGs?oc=5",
-      "published_at": "2026-12-26T06:01:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "901dcca0892cc7d9",
-      "title": "Amazon weighs opening its store to OpenAI and Meta AI agents",
-      "company": "OpenAI",
-      "type": "提携",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Dealroom",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0VuYUc0UW5SenBZRXUxQnhCeEJGR3A1TVFVeG9aYWF5cVo3Nm1PcFY1cEt4QW05V0NmSHY3c2U2RGo5VGp5VVBKdF9wN0M1TTJONTFNdEdvbTVFeERvSVJxMkdxTXFUb19icHhRNXEydWU5SUw0SDJBMUpZQ1Y5QS14VnJFOXNhWXo2bmtGYlduSmhBMFBLUVVR?oc=5",
-      "published_at": "2026-12-26T05:26:25.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "190507e003ac9978",
-      "title": "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "AI Weekly",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWVxWEhxLTdVUFFVRzlrM1Fqb0dnU3l3M3lJYTFwMy00TjIzXzlfZGN4NV9VaUZjUjBOcG53cWVabWU0REVQaUI0dG9xc0htcUpMZXowdnlONlFvdnZjc2JSR2ZzdFczdnZDNDd3VnU4b042NnY5MGp1bndKY2UwR1piWjE3a0llR3c?oc=5",
-      "published_at": "2026-12-26T04:59:59.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "f432ad5543daba6d",
-      "title": "Hyperliquid's new OpenAI perpetual prices the company near $1.6 trillion",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Startup Fortune",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEhEZFMxb19yYzI5RmU4UUowSjlhdE9VYU5nR2pJTHoxejZ6M1l0aDJaZzBKNWl4RWxtWkNMb0tHbzQ1QUk1VkNIUE43YkU1cXl6RnlaNGxhaFNBUW9lb2x5dTBkSGZFdllhZ3h6cU5KSDJGejRka2dzcmFYVmJ4UzRsQ1pQQThrOVBOTGhrLXJJaElEVjNidk1zSlNIUQ?oc=5",
-      "published_at": "2026-12-26T02:08:44.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "8d1260e1c528d685",
-      "title": "株に沸き、泣いた韓国 AI相場乱高下でも冷めぬ投資熱",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "日本経済新聞",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwRktpUXF2eUVoTmt2RFR2ckU4SklNSzFrQkotdVdyUGtyQmRfWENxSXp4R1Y3djJvRjMtdXcwTEdsZzJPTkZlTTUwQlUyQ0NNTGRXN1VrOHdDNk5ZYzliTFNvY2VlQVU5MW04Qw?oc=5",
-      "published_at": "2026-12-26T02:00:00.000Z",
       "analysis": "rule"
     }
   ]
