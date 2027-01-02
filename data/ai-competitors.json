@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:45:07.365Z",
+  "updated_at": "2027-01-02T01:53:15.197Z",
   "companies": [
     "OpenAI",
     "Google",
@@ -24,9 +24,9 @@
   "matrix": {
     "OpenAI": {
       "新モデル": 7,
-      "資金調達": 18,
+      "資金調達": 19,
       "提携": 6,
-      "規制": 11,
+      "規制": 12,
       "その他": 106
     },
     "Google": {
@@ -34,14 +34,14 @@
       "資金調達": 1,
       "提携": 0,
       "規制": 0,
-      "その他": 13
+      "その他": 14
     },
     "Anthropic": {
       "新モデル": 17,
-      "資金調達": 27,
+      "資金調達": 28,
       "提携": 6,
       "規制": 6,
-      "その他": 187
+      "その他": 195
     },
     "Meta": {
       "新モデル": 0,
@@ -103,11 +103,180 @@
       "新モデル": 2,
       "資金調達": 9,
       "提携": 1,
-      "規制": 22,
+      "規制": 21,
       "その他": 78
     }
   },
   "items": [
+    {
+      "id": "9f8c19d2957c17c9",
+      "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry",
+      "company": "OpenAI",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Mashable",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
+      "published_at": "2027-01-02T00:19:52.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "fd9d4f5c7e5e61a9",
+      "title": "Anthropic Sift Disclosure: Claude Titles, 0 Full Chats",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmxYamVHRUlWQWV5Q0d0UzRES3p3S2llT0Roc2dxeWRhVHRwNXltaFM0bXpkRVhVTFQydVBTZWNTejFHM215Ukh2VXJ4YmVBdG1QNWtaRUFNYXREN0FfV2plV21YRWF3QVNVdDJIQzZ0LTVwZTktM0NLZ0d3akhxNl9fZzhKUjRCLXA3Vk5VMlRIQQ?oc=5",
+      "published_at": "2027-01-02T00:18:13.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "54ecfdfd6b6d9ca1",
+      "title": "Anthropic Says It Mistakenly Shared User Data with Vendor",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Information",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWpJUGRmMWR1ZG9RU0FGVkRTT2F4V056ZlhadXNiaVQxeHJfbXdwd3FHU2I1Qmw3ZWVOcXBYWENKUzVLeXRtX2Y2S3ZKakgtOHFPbXVLVU1rOEI3OWk2T3B2M0hWV3RIR0wxendsOWh1VlFfbUFkSno4WUw4M19ZX1U5MHZEcGNIWVZFdUNiZU9EMWFM?oc=5",
+      "published_at": "2027-01-02T00:01:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "057a70172f84035b",
+      "title": "Anthropic Hides Device Scanner In Claude Desktop",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5",
+      "published_at": "2027-01-01T23:30:42.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "36231dc6c9122160",
+      "title": "Anthropic: Admits Sending Chat Titles to Fraud Vendor Sift for…",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Buttondown",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2hkbkY0WFhFX1hQMTJBdmlEOU5BMXVxcW44YzZfa0Z5dDctbGJzMDJZSDIxT201YWpQZTVOWTJleDEtUHo1SnRlMnk4NXFreGNoZG53aGdHb1Q2VXM5bXo2LWZFN0hqZmNDd1hybnlZZWkzaWxZbUZPNkdJMTNCOUFuNl9SRTFpN0sxbWVVRDlwZFBpWE9oZw?oc=5",
+      "published_at": "2027-01-01T23:20:38.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "e48b76d86c539117",
+      "title": "'We’re fixing the issue for all users’: Anthropic plans audit after Claude chat titles and location data shared over years",
+      "company": "Anthropic",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Investor Junkie",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXlKRVBXVU9XRmc3VnZDYWViS3Y4NXFMRzZCalBZVlJ4QklkR3gtbk5ZUlBVOVFyUEhJTEtzTnFSWmF4Y1lKWVk2WlF1V2VLVXdIRGxYWTZMMnNONlpDNU9jNnE2eWo3WDFQRG9ydDR6Z1pOZGhjNlFnMWUyOFV0U3pjenFCd3VsbDhGS2ppVkVPdllEczVuT0RMVQ?oc=5",
+      "published_at": "2027-01-01T23:18:23.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "efc705ee14cd568e",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "company": "OpenAI",
+      "type": "規制",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn?oc=5",
+      "published_at": "2027-01-01T22:37:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "8265ab7d648816d9",
+      "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Engadget",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+      "published_at": "2027-01-01T22:36:00.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "08936ea26bd2a6a6",
+      "title": "Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXJscW4yVUpJQ00zYWM3WFRBeFpXMW9fQXVkT2NhTThBdThpOXFZcHZET1pFb2Q2cllhbGk3RXY3RHU5TS1sWjZPWkhCTGppMUNjSmctWEJnQ050UjlRWEZodlVkTnpjTmMzS2dhem9UQTVtQnZpV25OTjdqLUxhd2hXMk42NVpWUDdzWkFLOUhuSkQ5c09rd2xLZ0d5aW9X?oc=5",
+      "published_at": "2027-01-01T21:51:06.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "fe7e67bf1fe2f5e9",
+      "title": "Anthropic Apologizes for Sending Claude Chat Information to Sift",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Gizmodo",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVA3NzBOSkJRa05Zb1RQQ01NUlpYNjR5aURrbDBibGVhT3VDbm9uT1pKR3BzWi1TR2V1VFlEVWU3R213S1ZFNDJRcW9yRlV4V29id0J6U1BlTHpaNV85NEtYanN1dkRsUno4dHVLTXk3b1lwZkJpOUExZjlyVFdNaHh6aWxEbnJ0NHZfZzRLU2pFZ3JSa0d0dExkdDdMQ3lRc3JsWjFPNFA5Z1VGWUNvU1l0SkNDQk5wcURn?oc=5",
+      "published_at": "2027-01-01T21:46:14.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "e48b28e989adc77b",
+      "title": "Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO",
+      "company": "OpenAI",
+      "type": "資金調達",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "FXEmpire",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUlmZ2c4SUpBdEtvOEJXVThvNnA4UlBVSGdrZGIzdEU3SEk2RmZYZmNFQ0VXeGlXTFVwckxOZDl6UUlUcjNlTkc0NWRtX2taVmlyZzQ1YjhSYU14aUVoUEJyaWpvZ2JSR3J5UUVjQXFGakQweHUwZFJ2TnU3bHItSWpRWmtJQlFiWDlwNjJHSlR4cTZhV195NU5VM1FUZk5TRFlublBGYl9jNnFtYlN0bW1FTWZmSjZ6b1RnZg?oc=5",
+      "published_at": "2027-01-01T21:42:13.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "51d23a277cd237a0",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published_at": "2027-01-01T21:08:31.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "ff24196703db03b0",
+      "title": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security?",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWpYRXdiemRhNi1lMjBROERCdzVrTWtOUEl6ZDZfTmVMOE1pTTRESWIyaE9zVExFM3c3b0d2T056SGVZelFZbDk2SE9iUUZ2bkJvRzlNMEJWa1FBLTY2WGJuUFhQRlA2SWlHMlFzZnZxc3ZGRERMdzAyYkVtNXJYUUw5UF93LURwZHVlalhyMmZBbTVEeXctc1lkWTlDS1U?oc=5",
+      "published_at": "2027-01-01T21:07:22.000Z",
+      "analysis": "rule"
+    },
     {
       "id": "df2a5a17107ae388",
       "title": "Grok 5 wins overall in reported research test as OpenAI leads three of four areas",
@@ -119,6 +288,19 @@
       "source": "Superpower Daily",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZmVaeVprZWQxb2dmMlZXNzZZNmUyYVJraGs0dThqZFBwdENaRkZtZ0hrbVB2cWZWQTVoVmpZRGYtck5QNWl2QjJFNDdldEFLRGFJMzdFN3JUNW83bUtYR1A0MzB4czBwd0I0V21YTGp0T0dicVlaakxjVzJkSVFBM3l2azNzTWdNMDZ4X0JIMFk1Mlcwamo4ZVZaUVFGVnhBMzBkUnhsM1JjcDhxR21Cb1U3eTM1dw?oc=5",
       "published_at": "2027-01-01T20:13:26.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "7556d15f47803209",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5",
+      "published_at": "2027-01-01T20:12:38.000Z",
       "analysis": "rule"
     },
     {
@@ -148,6 +330,19 @@
       "analysis": "rule"
     },
     {
+      "id": "5b5b612101877318",
+      "title": "熱血Gemini、Kimiは移り気 日米中9種のAIが安保実験で見せた性格",
+      "company": "Google",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "日本経済新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTkZka3NGU1RYRWJ3T1diRldBZndNY3VMT1p1MmMtNGw5SXoyOF92MHU1NldRNjJHblQ2Y1pqWUlpc1dlN3Bmek5LMGd6Zmo1UWRPcUE3X21Sc2tWVl9tNFNIeGVtNDFGTkltZA?oc=5",
+      "published_at": "2027-01-01T20:00:00.000Z",
+      "analysis": "rule"
+    },
+    {
       "id": "85b64cffb4123f46",
       "title": "Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing",
       "company": "Anthropic",
@@ -171,6 +366,32 @@
       "source": "AFP.com",
       "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLOFMySEN0dHpEZkNWNDI1TUdmSUl6VHE3VnpXaUJEQ2Y2SG11UTl1SHVBV25EeFVwdG5jQmlULVF1ZDNvbFMtbVRldw?oc=5",
       "published_at": "2027-01-01T19:02:14.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "88fa656ffa27db68",
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "company": "その他",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+      "published_at": "2027-01-01T18:34:52.000Z",
+      "analysis": "rule"
+    },
+    {
+      "id": "96fde235443645a4",
+      "title": "Anthropic accidentally shared Claude chat titles for over two years",
+      "company": "Anthropic",
+      "type": "その他",
+      "summary": "",
+      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
+      "crisis_score": 2,
+      "source": "Hacked.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5odzVzc0tsOEV2NjRJYU1DN1hPQXVWeHd6bjduODlIV2FIb3R6SnN0bld2WkNQX190UWRJVW1mZ0pSbnZ2ZWVoMkxQRWtUZVNSSktZNHowYzdxMnpnNzIyQ25pdlhyTzg?oc=5",
+      "published_at": "2027-01-01T18:31:56.000Z",
       "analysis": "rule"
     },
     {
@@ -7516,84 +7737,6 @@
       "source": "日本経済新聞",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwRktpUXF2eUVoTmt2RFR2ckU4SklNSzFrQkotdVdyUGtyQmRfWENxSXp4R1Y3djJvRjMtdXcwTEdsZzJPTkZlTTUwQlUyQ0NNTGRXN1VrOHdDNk5ZYzliTFNvY2VlQVU5MW04Qw?oc=5",
       "published_at": "2026-12-26T02:00:00.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "75ea160734defbd7",
-      "title": "Anthropic Files Patents on 8 of 270 Claude Biology Ideas",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "shattered.io",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVC0zR0dzclJTaVBrU1RNdnppbWVGeDU2MzhEUVZDck82UUJJWFVZTHcyVHRfbXdndURvSmZlQlhNSWZFQ3piTHRLTWZfZ1E0X20zWGE4NDh4U0NNWXZNRUdnUktITEZiNFB4M25WdzJKbHpaVGFTb0xKUHFEUVBKRGRxRmo4alZnLXpaVWRaXzBfY0Jka3pEQjV3?oc=5",
-      "published_at": "2026-12-26T01:03:39.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "cad7b98529b5dd06",
-      "title": "AI Disaster Deadlines",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "published_at": "2026-12-25T23:31:32.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "ee245ad4f27ee418",
-      "title": "Anthropic, Meta book hunt for AI sparks fears over access to knowledge",
-      "company": "Anthropic",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Türkiye Today",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFlPZEo2UDdBd0E2SFNLbVdCamR2bWhxQlF0UXlMR0RiczY3R2lOcnZpSGo4X3V4X0pGR0tDV0hnTlZNd3dEV0Q3MDlQQ0kxTlB4aU41bVJWVDZ0VXZEMGlSQV9lR2pMd0s5MUdaM0I4UGFYeWJnSUlPWUNKYThCZE1icUVZenRncktOQmltUFBkXzNJMTZScWRJRXZkc1Q0RkpkNTJ6MUJmNEFNclJFQk95dnp1RnM?oc=5",
-      "published_at": "2026-12-25T23:26:04.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "a8120882957d1798",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "company": "その他",
-      "type": "規制",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 5,
-      "source": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published_at": "2026-12-25T23:25:29.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "c7a62042621a771c",
-      "title": "'Artificial' makes the OpenAI origin story into a thriller",
-      "company": "OpenAI",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "NPR",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
-      "published_at": "2026-12-25T23:11:35.000Z",
-      "analysis": "rule"
-    },
-    {
-      "id": "1796e4ad86c8ed19",
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "company": "その他",
-      "type": "その他",
-      "summary": "",
-      "conclusion": "AI分析待ち（APIキー未設定または分析失敗のため、キーワードによる暫定分類です）",
-      "crisis_score": 2,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "published_at": "2026-12-25T22:13:39.000Z",
       "analysis": "rule"
     }
   ]
